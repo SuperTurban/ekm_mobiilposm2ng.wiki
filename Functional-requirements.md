@@ -29,4 +29,3 @@ The next requirements presume that user has chosen a username.
 8. User should be able to skip the information part (see requirements 4. - 7.)
 9. User should be able to get a task after the information is skipped by the user (All possible task types are defined in functional requirements of the web application)
 7. User should be able to see destination points of all the games that the user has joined, on one map.
-Kohale jõudes automaatselt saab aru, et oled punktis ja ilmub lisainfo ja ülesanne (kui lisatud)
