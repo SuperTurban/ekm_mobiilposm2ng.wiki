@@ -20,13 +20,13 @@
 
 The next requirements presume that user has chosen a username.
 
-2. User should be able to join multible games at once.
-3. User should be able to see statistics of best players for each game.
+2. User should be able to join at least one game.
+3. User should be able to see a real-time leaderboard for each game.
 4. When the user has reached a destination point, the user should be able to read information about the destination point.
 5. When the user has reached a destination point, the user should be able to hear an audio clip about the destination point.
 6. User should be able to re-play and scroll the audio clip.
 7. When the user has reached a destination point, the user should be able to see (a) picture(s) about the destination point.
 8. User should be able to skip the information part (see requirements 4. - 7.)
-9. User should be able to get a task after the information is skipped/read by the user (The given task is defined in the 
-7. User should be able to see destination points of all the games that the user has joined.
+9. User should be able to get a task after the information is skipped by the user (All possible task types are defined in functional requirements of the web application)
+7. User should be able to see destination points of all the games that the user has joined, on one map.
 Kohale jõudes automaatselt saab aru, et oled punktis ja ilmub lisainfo ja ülesanne (kui lisatud)
