@@ -9,7 +9,7 @@
 1. Challenges are questions or some other tasks like uploading a photo(?), administrator chooses the type.
 1. Administrator can edit destinations.
 1. Administrator can activate/deactivate games.
-
+1. Adminsitrator can watch leaderboards by games.
 1. Administrator can log out.
 # Mobiilirakendus
 
