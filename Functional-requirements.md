@@ -1,6 +1,6 @@
 
 
-#Veebirakendus
+# Veebirakendus
 1. Saab luua mänge. ( pealkiri, punktid, tutvustus, märge kas jalgsi/rattaga/autoga läbitav, statistika keskmine läbimisaeg vms)
 1. Mänge saab luua ainult admin.
 1. Saab lisada mängudele sihtpunkte.
