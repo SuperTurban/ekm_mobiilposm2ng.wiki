@@ -1,16 +1,15 @@
-
 ## Webapp
 1. Administrator can log in.
 1. Administrator can create games, games have title, description and destinations.
 1. Administrator can edit games.
 1. Administrator can create and add destinations to a game, destionations have GPS coordinates, name, information, challenge.
+1. Coordinates can be selected from interactive map.
 1. Administrator can remove destionations from a game.
 1. Information can be audio, photo or text. Administrator chooses the type.
 1. Challenges are questions or some other tasks like uploading a photo(?), administrator chooses the type.
 1. Administrator can edit destinations.
 1. Administrator can activate/deactivate games.
 1. Adminsitrator can watch leaderboards by games.
-1. Administrator can send an email to a player.
 1. Administrator can log out.
 # Mobiilirakendus
 
