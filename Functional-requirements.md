@@ -10,12 +10,13 @@
 1. Administrator can edit destinations.
 1. Administrator can activate/deactivate games.
 1. Adminsitrator can watch leaderboards by games.
+1. Administrator can send an email to a player.
 1. Administrator can log out.
 # Mobiilirakendus
 
 1. User has to choose a username when opening the app the first time.
 
-The next requirements presume that user has chosen a username.
+The next requirements presume that user has chosen a username and email.
 
 2. User should be able to join at least one game.
 3. User should be able to see a real-time leaderboard for each game.
