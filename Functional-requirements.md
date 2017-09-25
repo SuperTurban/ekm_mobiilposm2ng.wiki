@@ -19,6 +19,7 @@
 1. User has to choose a username when opening the app the first time.
 
 The next requirements presume that user has chosen a username.
+
 2. User should be able to join multible games at once.
 3. User should be able to see statistics of best players for each game.
 4. When the user has reached a destination point, the user should be able to read information about the destination point.
