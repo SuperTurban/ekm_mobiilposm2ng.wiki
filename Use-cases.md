@@ -7,3 +7,6 @@
 ## Use Cases for mobile app
 * App user can choose multiple games to follow
 * App user can check the leaderboard to see how well others are doing
+
+## UC-1 Joining a game
+
