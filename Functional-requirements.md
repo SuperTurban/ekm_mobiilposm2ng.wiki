@@ -22,7 +22,7 @@ The next requirements presume that user has chosen a username.
 
 2. User should be able to join at least one game.
 3. User should be able to see a real-time leaderboard for each game.
-4. When the user has reached a destination point, the user should be able to read information about the destination point.
+4. When the user has reached a destination point, the user should be able to read a text paragraph about the destination point.
 5. When the user has reached a destination point, the user should be able to hear an audio clip about the destination point.
 6. User should be able to re-play and scroll the audio clip.
 7. When the user has reached a destination point, the user should be able to see (a) picture(s) about the destination point.
