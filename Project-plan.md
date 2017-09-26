@@ -8,8 +8,9 @@
 * In-house communication: Facebook, Skype and regular meetups if agreed beforehand.
 * Client communication: Email, Skype and regular meetups.
 
-# Planned meetups with the client
-* 27.09.2017
+# Planned interviews/meetups with the client
+* 24.09.2017 Skype interview
+* 27.09.2017 meetup
 *
 
 # Work processes
