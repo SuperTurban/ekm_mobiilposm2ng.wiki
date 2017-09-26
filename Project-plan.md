@@ -1,5 +1,10 @@
 # Roles
-* **Tambet **
-* **Meeri **
-* **Kuldar **
-* **Joel **
+* **Tambet**
+* 
+* **Meeri**
+*
+* **Kuldar**
+*
+* **Joel**
+*
+
