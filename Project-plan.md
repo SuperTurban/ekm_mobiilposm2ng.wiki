@@ -22,7 +22,7 @@
 * We will ask client questions regularly in case we come across any while implementing the system.
 
 **How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc)?**
-* There is going to be project lead for web and Android application development. 
+* There is going to be a project lead for web and Android application development. 
 * The project leads is going to assign tasks.
 * All 4 team members will take part in developing the system in the second iteration.
 * The team member who is assigned a task is responsible for getting it done.
