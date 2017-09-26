@@ -41,3 +41,4 @@
 * The functionality is manually tested by all team members and the customer.
 * The functionality is up in the server.
 
+# Scope
