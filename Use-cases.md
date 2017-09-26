@@ -22,7 +22,7 @@
 1. 
 2. 
 
-# Mob app UC-3 - Solving a task in a reached destination point
+# Mob app UC-3 - Answering a question in the reached destination point
 ##  Preconditions
 1. The user has chosen a username and inserted email address.
 2. The user has joined a game.
