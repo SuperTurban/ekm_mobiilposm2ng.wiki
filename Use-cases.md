@@ -8,3 +8,4 @@
 * App user can choose multiple games to follow
 * App user can check the leaderboard to see how well others are doing
 
+# Mob app UC-1 - Joining a game
