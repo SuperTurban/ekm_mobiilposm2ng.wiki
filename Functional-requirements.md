@@ -11,6 +11,7 @@
 1. Administrator can activate/deactivate games.
 1. Adminsitrator can watch leaderboards by games.
 1. Administrator can log out.
+1. Administrator can send an email to a user.
 # Mobiilirakendus
 
 1. User has to choose a username when opening the app the first time.
