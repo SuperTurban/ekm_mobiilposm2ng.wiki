@@ -1,18 +1,19 @@
 ## Webapp
-1. Administrator can log in.
-1. Administrator can create games, games have title, description and destinations.
-1. Administrator can edit games.
-1. Administrator can create and add destinations to a game, destionations have GPS coordinates, name, information, challenge.
-1. Coordinates can be selected from interactive map.
-1. Administrator can remove destionations from a game.
-1. Information can be audio, photo or text. Administrator chooses the type.
-1. Challenges are questions or some other tasks like uploading a photo(?), administrator chooses the type.
-1. Administrator can edit destinations.
-1. Administrator can activate/deactivate games.
-1. Adminsitrator can watch leaderboards by games.
-1. Administrator can log out.
-1. Administrator can send an email to a user.
-# Mobiilirakendus
+1. Administrator should be able to log in.
+1. Administrator should be able to create games.
+1. Games should have title, description and destinations.
+1. Administrator should be able to edit games (title, desc, destinations).
+1. Administrator should be able to create destinations and add destinations to a game.
+1. Destinations should have GPS coordinates, name, information, challenge. Information is audio, image or text.
+1. Administrator should be able to select coordinates form a map.
+1. Challenges are questions or some other tasks like uploading a photo(?).
+1. Administrator should be able to edit destinations.
+1. Administrator should be able to activate/deactivate games.
+1. Administrator should be able to see leaderboards.
+1. Administrator should be able to log out.
+1. Administrator should be able to send an email to a user.
+
+# Mobile application
 
 1. User has to choose a username when opening the app the first time.
 
