@@ -9,7 +9,7 @@
 * Client communication: Email, Skype and regular meetups.
 
 # Planned interviews/meetups with the client
-* 24.09.2017 Skype interview
+* 24.09.2017 Skype talk
 * 27.09.2017 meetup
 *
 
