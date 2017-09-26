@@ -9,3 +9,4 @@
 * App user can check the leaderboard to see how well others are doing
 
 # Mob app UC-1 - Joining a game
+# Mob app UC-2 - Checking the game leaderboard
