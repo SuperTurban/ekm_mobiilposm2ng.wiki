@@ -24,8 +24,9 @@
 
 # Mob app UC-3 - Answering a question in the reached destination point
 ##  Preconditions
-1. The user has chosen a username and inserted email address.
-2. The user has joined a game.
+1. The mobile app is opened.
+2. The user has chosen a username and inserted email address.
+3. The user has joined a game.
 ## Steps
 1. The user starts moving from its location to a desired a destination point on the map.
 2. When reaching the destination point close enough, a popup appears on top of the map.
