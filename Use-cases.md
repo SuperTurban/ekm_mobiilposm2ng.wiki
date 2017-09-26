@@ -35,4 +35,8 @@
 5. A notification will be displayed about if the answer was right or wrong. The correct answer is shown as well.
 6. The user clicks "Close" to close the popup.
 
-# Web app UC-4 - 
+# Web app UC-4 - Creating a new game
+
+# Web app UC-5 - Deactivating a game
+
+# Web app UC-6 - Sending an email to a user
