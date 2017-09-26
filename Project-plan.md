@@ -37,5 +37,7 @@
 *
 
 **What is the definition of DONE on a task?**
-* If the functionality works as expected and is manually tested by all team members and the customer.
+* The functionality works as expected.
+* The functionality is manually tested by all team members and the customer.
+* The functionality is up in the server.
 
