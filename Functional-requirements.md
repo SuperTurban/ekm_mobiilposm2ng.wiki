@@ -28,3 +28,6 @@ The next requirements presume that user has chosen a username and email.
 8. User should be able to skip the information part (see requirements 4. - 7.)
 9. User should be able to get a task after the information is skipped by the user (All possible task types are defined in functional requirements of the web application)
 7. User should be able to see destination points of all the games that the user has joined, on one map.
+8. When user hasn't reached a destination point and clicks on it on the map, then the user is able to see a picture and a name of the place.
+9. The user is able to choose if they want to see destination points of all games or some particular games on the map.
+10. The user is able to turn on notifications from the app.
