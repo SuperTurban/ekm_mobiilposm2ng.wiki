@@ -6,7 +6,7 @@
 1. Administrator should be able to create destinations and add destinations to a game.
 1. Destinations should have GPS coordinates, name, information, challenge. Information is audio, image or text.
 1. Administrator should be able to select coordinates form a map.
-1. Challenges are questions or some other tasks like uploading a photo(?).
+1. Challenges are questions or some other tasks like uploading a photo(?). Questions have answers, that administrator should be able to enter.
 1. Administrator should be able to edit destinations.
 1. Administrator should be able to activate/deactivate games.
 1. Administrator should be able to see leaderboards.
