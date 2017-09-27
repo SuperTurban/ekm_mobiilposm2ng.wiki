@@ -25,7 +25,6 @@ The next requirements presume that user has chosen a username and email.
 5. When the user has reached a destination point, the user should be able to hear an audio clip about the destination point.
 6. User should be able to re-play and scroll the audio clip.
 7. When the user has reached a destination point, the user should be able to see (a) picture(s) about the destination point.
-8. User should be able to skip the information part (see requirements 4. - 7.)
 9. User should be able to get a task after the information is skipped by the user (All possible task types are defined in functional requirements of the web application)
 7. User should be able to see destination points of all the games that the user has joined, on one map.
 8. When user hasn't reached a destination point and clicks on it on the map, then the user is able to see a picture and a name of the place.
