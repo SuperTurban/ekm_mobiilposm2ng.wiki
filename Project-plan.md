@@ -11,7 +11,7 @@
 # Planned talks/meetups with the client
 * 24.09.2017 Skype talk
 * 27.09.2017 meetup
-*
+* 16.10.2017 meetup
 
 # Work processes
 **How and using what materials the customer is going to understand what you are going to build?**
