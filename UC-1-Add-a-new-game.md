@@ -24,7 +24,7 @@ The web application user
 5. User is redirected to a new webpage which contains:
    1. All the information that the user added in the CNG view.
 # Alternate flows
-## Alternate flow 1 (AF-1)
+## Alternate flow 1 (AF-1) "There are no points of interests to choose"
 1. Same as BF
 2. A new webpage, create new game view (CNG view), is opened which contains:
    1. Same as BF.
@@ -35,7 +35,7 @@ The web application user
 3. User inserts a game title and description.
 4. User clicks on "Salvesta".
 5. An error message appears saying "Please choose a valid point of interest!".
-## Alternate flow 2 (AF-2)
+## Alternate flow 2 (AF-2) "Cancelling the game creation"
 1. Same as BF.
 2. Same as BF.
 3. Same as BF.
