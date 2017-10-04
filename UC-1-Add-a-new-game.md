@@ -2,7 +2,7 @@
 REQ-2
 # Use case description
 Adding a new game.
-# The goal is the use case
+# The goal of the use case
 To add a new game.
 # Primary actor
 The web application user
