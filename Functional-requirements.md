@@ -10,7 +10,7 @@
 1. Administrator should be able to log out.
 1. Administrator should be able to send an email to a user.
 
-# Mobile application
+## Mobile application
 1. User shall choose a username and an email when opening the app the first time.
    1. The user can't continue if username and email haven't been inserted.
 1. User should see a map which contains points of destination and should be able to navigate to them.
