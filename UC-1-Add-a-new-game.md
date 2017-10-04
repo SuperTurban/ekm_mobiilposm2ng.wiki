@@ -19,7 +19,7 @@ The web application user
    3. A dropdown containing all the points of interests in the database.
    4. A button "Salvesta".
    5. A button "Tühista".
-3. User inserts a game title, description and chooses a point of interest.
+3. User inserts a game title, description and chooses at least point of interest.
 4. Uses clicks on "Salvesta".
 5. User is redirected to a new webpage which contains:
    1. All the information that the user added in the CNG view.
