@@ -16,7 +16,7 @@
 1. User should see a map which contains points of destination and should be able to navigate to them.
    1. If the user has joined more than 1 game, then points of destination of all games are displayed at once on the map.
    1. If the user has completed a task in a point of destination, then the point of interest will not be displayed on the map.
-1. When the user clicks on a point of destination, a popup appears which contains a title and a short description of the place.
+1. When the user clicks on a point of destination, a popup appears which contains a title, photo and a short description of the place.
 1. User should be able to join at least one game. [UC-3](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-3-Join-a-game)
 1. User should be able to see a real-time leaderboard for each game.
    1. User doesn't have to join any games in order to see the leaderboards.
@@ -27,7 +27,6 @@
 1. User should be able to re-play and scroll the audio clip.
 1. When the user has reached a destination point, the user should be able to see (a) picture(s) about the destination point.
 1. User should be able to get a task after the information is skipped by the user (All possible task types are defined in functional requirements of the web application)
-1. When user hasn't reached a destination point and clicks on it on the map, then the user is able to see a picture and a name of the place.
 1. The user is able to choose if they want to see destination points of all games or some particular games on the map.
 1. The user should be able to turn on notifications from the app.
     1. The notification will let the mobile app user know when they are close to a point of destination.
