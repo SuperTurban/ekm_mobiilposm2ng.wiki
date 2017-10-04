@@ -29,14 +29,14 @@ Admin clicks on a "Lisa uus punkt" button in the web application.
    1. A button "Kustuta".
    1. A button "Lisa uus punkt".
    1. A button "Tagasi esilehele".
-# Alternate flows
-## Alternate flow 1 (AF-1)
+# Alternative flows
+## Alternative flow 1 (AF-1)
 1. Same as BF
-2. Admin  does not enter anything on some of the mandatory fields or inserts incorrect input.
+2. Admin does not enter anything on some of the mandatory fields or inserts incorrect input.
 3. Admin clicks "Salvesta".
-4. User is shown corresponding error message on the same page.
+4. The admin is shown corresponding error message on the same page.
 5. An error message appears saying "Please choose a valid point of interest!".
-## Alternate flow 2 (AF-2)
+## Alternative flow 2 (AF-2)
 1. Same as BF.
 2. Same as BF.
 3. User clicks on "Tühista".
