@@ -30,4 +30,4 @@
 1. When user hasn't reached a destination point and clicks on it on the map, then the user is able to see a picture and a name of the place.
 1. The user is able to choose if they want to see destination points of all games or some particular games on the map.
 1. The user should be able to turn on notifications from the app.
-    1. The notification will let the mobile app user know when they are close to a point of interest.
+    1. The notification will let the mobile app user know when they are close to a point of destination.
