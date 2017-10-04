@@ -1,5 +1,5 @@
 # Functional requirement
-REQ-2
+Web application REQ-2
 # Use case description
 Adding a new game.
 # The goal of the use case
