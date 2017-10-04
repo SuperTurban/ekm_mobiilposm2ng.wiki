@@ -69,3 +69,5 @@
 [Web app REQ-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/7) 9h
 
 [Mob app REQ-1](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/8) 5h
+
+- TO DO
