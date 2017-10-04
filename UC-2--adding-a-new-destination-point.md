@@ -25,8 +25,8 @@ Admin clicks on a "Lisa uus punkt" button in the web application.
 3. Admin clicks on "Salvesta".
 4. Admin is redirected to a new webpage which contains:
    1. All the information that the user added in the CNG view.
-   1. A button "Muuda".
-   1. A button "Kustuta".
+   1. A button "Muuda" next to every added point.
+   1. A button "Kustuta" next to every added point.
    1. A button "Lisa uus punkt".
    1. A button "Tagasi esilehele".
 # Alternative flows
