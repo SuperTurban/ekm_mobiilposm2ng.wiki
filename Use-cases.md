@@ -1,5 +1,5 @@
-## [Mob app UC-1 - Joining a game](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-1-Add-a-new-game)
-# Mob app UC-2 - Checking the game leaderboard
+## [UC-1 - Add a new game](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-1-Add-a-new-game)
+## [UC-2 - ]
 ## Preconditions
 1. The user has chosen a username and inserted an email address.
 ## Steps
