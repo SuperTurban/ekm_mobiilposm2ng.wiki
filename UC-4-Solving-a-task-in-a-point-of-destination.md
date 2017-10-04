@@ -1,5 +1,5 @@
 # Functional requirement
-Mobile application REQ-6 - REQ-10.
+[Mobile application req-6 & req-10.](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Functional-requirements#mobile-application)
 # Use case description
 When the user reaches a point of destination, the user is able to get information and a task about the reached destination.
 # The goal of the use case
