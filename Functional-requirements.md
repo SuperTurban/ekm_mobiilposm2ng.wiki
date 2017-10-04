@@ -17,7 +17,7 @@
    1. If the user has joined more than 1 game, then points of destination of all games are displayed at once on the map.
    1. If the user has completed a task in a point of destination, then the point of interest will not be displayed on the map.
 1. When the user clicks on a point of destination, a popup appears which contains a title and a short description of the place.
-1. User should be able to join at least one game.
+1. User should be able to join at least one game. [UC-3](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-3-Join-a-game)
 1. User should be able to see a real-time leaderboard for each game.
    1. User doesn't have to join any games in order to see the leaderboards.
    1. A leaderboard contains top 10 users who have gathered the most points in a game.
