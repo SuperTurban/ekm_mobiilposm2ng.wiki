@@ -1,8 +1,19 @@
 # Roles
 * **Tambet**
+1. Client interactions
+1. Project management
+1. Testing
+1. Documentation
 * **Meeri**
+1. Documentation
+1. Testing
 * **Kuldar**
+1. Back-end code
+1. System administration
 * **Joel**
+1. Design
+1. Front-end code
+1. UX
 
 # Communication means
 * In-house communication: Facebook, Skype and regular meetups if agreed beforehand.
