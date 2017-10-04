@@ -7,10 +7,10 @@ User has solved a task by answering a question about the destination.
 # Primary actor
 The mobile application user
 # Preconditions
-1. User is logged into the web application
-2. The main page of the web application is opened.
+1. The mobile app is opened
+2. 
 # Trigger
-
+The user reaches a point of destination within the coordinates that are defined for the point of destination.
 # Basic flow (BF)
 
 # Alternate flows
