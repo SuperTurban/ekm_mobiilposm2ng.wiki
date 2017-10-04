@@ -1,5 +1,5 @@
 ## [UC-1 - Add a new game](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-1-Add-a-new-game)
-## [UC-2 - ]
+## [UC-2 - Adding a new destination point](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-2--Adding-a-new-destination-point)
 ## Preconditions
 1. The user has chosen a username and inserted an email address.
 ## Steps
