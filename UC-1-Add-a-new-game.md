@@ -1,9 +1,9 @@
 # Functional requirement
-REQ-1
+REQ-2
 # Use case description
-Adding a new game with a task on the web application.
+Adding a new game.
 # The goal is the use case
-The added game can be chosen to play on the mobile application, if activated.
+To add a new game.
 # Primary actor
 The web application user
 # Preconditions
@@ -16,7 +16,7 @@ The web application user
 2. A new webpage, create new game view (CNG view), is opened which contains:
    1. A textfield for game title.
    2. A textfield for game description.
-   3. A dropdown containing all the points of interests in the database. (to specify)
+   3. A dropdown containing all the points of interests in the database.
    4. A button "Salvesta".
    5. A button "Tühista".
 3. User inserts a game title, description and chooses a point of interest.
@@ -27,4 +27,21 @@ The web application user
    3. A button "Lisa pärimuslugu".
    4. A button "Lisa helisalvestis".
 # Alternate flows
+## Alternate flow 1 (AF-1)
+1. Same as BF
+2. A new webpage, create new game view (CNG view), is opened which contains:
+   1. Same as BF.
+   2. Same as BF.
+   3. The dropdown of points of interests contains no values.
+   4. Same as BF.
+   5. Same as BF.
+3. User inserts a game title and description.
+4. User clicks on "Salvesta".
+5. An error message appears saying "Please choose a valid point of interest!".
+## Alternate flow 2 (AF-2)
+1. Same as BF.
+2. Same as BF.
+3. Same as BF.
+4. User clicks on "Tühista".
+5. User is redirected to the main page of web application.
 # Postconditions
