@@ -1,21 +1,4 @@
-# Mob app UC-1 - Joining a game
-## Aim
-Users can choose and join a game
-## Primary actor
-Users
-## Preconditions
-1. The user has downloaded the app
-2. The user has chosen a username and inserted an email address.
-## Steps
-App has a list of games, which can be chosen (multiple at a time), to see locations on the map for the games
-###Main scenario
-1. First time opening the app, it requests to choose a username and optional email or phone number
-###Alternative scenario
-
-## Postconditions
-
-## Data received
-
+## [Mob app UC-1 - Joining a game](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-1-Add-a-new-game)
 # Mob app UC-2 - Checking the game leaderboard
 ## Preconditions
 1. The user has chosen a username and inserted an email address.
