@@ -7,8 +7,8 @@ To add a new game.
 # Primary actor
 The web application user
 # Preconditions
-2. User is logged into the web application
-3. The main page of the web application is opened.
+1. User is logged into the web application
+2. The main page of the web application is opened.
 # Trigger
 * The user wants/needs to add a new game.
 # Basic flow (BF)
