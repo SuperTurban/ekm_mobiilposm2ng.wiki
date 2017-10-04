@@ -11,23 +11,24 @@ Administrator
 # Trigger
 Admin clicks on a "Lisa uus punkt" button in the web application.
 # Basic flow (BF)
-1. Trigget takes to new webpage, create new destination point view (CND view), is opened which contains:
-   1. A mandatory textfield for destination point name.
-   2. A mandatory textfield for description points.
-   3. A upload field for uploading an image or audio files.
-   3. A textfield for question about the destination point
-   5. A textfield for extra text information.
-   6. A textfield for the answer of the question.
-   7. A map, where admin can choose the destinations point coordinate (mandatory)
-   8. A button "Salvesta".
-   9. A button "Tühista".
+1. Trigger takes to a new webpage, create new destination point view (CND view), is opened which contains:
+   1. A mandatory text field for destination point name.
+   1. A mandatory text field for an introductory description for the point.
+   1. An upload field for uploading an image or audio files.
+   1. A text field for question about the destination point
+   1. A text field for extra text information.
+   1. A text field for the answer of the question.
+   1. A map, where admin can choose the destination's point coordinate (mandatory)
+   1. A button "Salvesta".
+   1. A button "Tühista".
 2. Admin inserts all the info.
 3. Admin clicks on "Salvesta".
 4. Admin is redirected to a new webpage which contains:
    1. All the information that the user added in the CNG view.
-   2. A button "Edit".
-   3. A button "New destionation point".
-   4. A button "Back to menu".
+   1. A button "Muuda".
+   1. A button "Kustuta".
+   1. A button "Lisa uus punkt".
+   1. A button "Tagasi esilehele".
 # Alternate flows
 ## Alternate flow 1 (AF-1)
 1. Same as BF
@@ -40,5 +41,24 @@ Admin clicks on a "Lisa uus punkt" button in the web application.
 2. Same as BF.
 3. User clicks on "Tühista".
 4. User is redirected to the main page of web application.
+## Alternative flow 3 (AF-3)
+* Trigger: Admin has clicked on "Muuda" button in the main application next to a point that needs to be edited
+1. Trigger takes to a new webpage, edit destination point view (CND view), is opened which contains (partially) prefilled fields:
+   1. A mandatory text field for destination point name.
+   1. A mandatory text field for an introductory description for the point.
+   1. An upload field for uploading an image or audio files.
+   1. A text field for question about the destination point
+   1. A text field for extra text information.
+   1. A text field for the answer of the question.
+   1. A map, where admin can choose the destination's point coordinate (mandatory)
+   1. A button "Salvesta".
+   1. A button "Tühista".
+1. Admin can insert or change the existing information.
+1. Same as BF.
+1. Same as BF.
+## Alternative flow 4 (AF-4)
+* Trigger: Admin has clicked on "Kustuta" button in the main application next to a point that needs to be deleted.
+1. The point has been removed from the list of the points
+
 # Postcondition
 Destination point is saved to the database.
