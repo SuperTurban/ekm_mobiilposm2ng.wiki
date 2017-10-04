@@ -1,9 +1,8 @@
 ## Webapp
 1. Administrator should be able to log in.
-1. Administrator should be able to create games.
-1. Games should have title, description and destinations.
-1. Administrator should be able to edit games (title, desc, destinations).
-1. Administrator should be able to create destinations and add destinations to a game.
+2. Administrator should be able to create games. (Detailed description)
+3. Administrator should be able to edit games (title, desc, destinations).
+4. Administrator should be able to create destinations and add destinations to a game.
 1. Destinations should have GPS coordinates, name, pre-destionation-information, after destination information and challenge. Information is audio, image or text.
 1. Administrator should be able to select coordinates form a map.
 1. Challenges are questions or some other tasks like uploading a photo(?). Questions have answers, that administrator should be able to enter.
