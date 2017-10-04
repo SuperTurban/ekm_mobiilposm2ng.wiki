@@ -22,10 +22,10 @@
    1. User doesn't have to join any games in order to see the leaderboards.
    1. A leaderboard contains top 10 users who have gathered the most points in a game.
    1. The leaderboard contains information: user's username and their points.
-1. When the user has reached a destination point, the user should be able to read a text paragraph about the destination point.
-1. When the user has reached a destination point, the user should be able to listen to an audio clip about the destination point.
+1. When the user has reached a destination point, the user should be able to read a text paragraph about the destination point. [UC-4](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-4-Solving-a-task-in-a-point-of-destination)
+1. When the user has reached a destination point, the user should be able to listen to an audio clip about the destination point. [UC-4](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-4-Solving-a-task-in-a-point-of-destination)
 1. User should be able to re-play and scroll the audio clip.
-1. When the user has reached a destination point, the user should be able to see (a) picture(s) about the destination point.
+1. When the user has reached a destination point, the user should be able to see (a) picture(s) about the destination point. [UC-4](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-4-Solving-a-task-in-a-point-of-destination)
 1. User should be able to get a task after the information is skipped by the user (All possible task types are defined in functional requirements of the web application)
 1. The user is able to choose if they want to see destination points of all games or some particular games on the map.
 1. The user should be able to turn on notifications from the app.
