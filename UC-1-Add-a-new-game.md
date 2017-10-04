@@ -44,4 +44,5 @@ The web application user
 3. Same as BF.
 4. User clicks on "Tühista".
 5. User is redirected to the main page of web application.
-# Postconditions
+# Postcondition
+The game is saved to the database with valid information.
