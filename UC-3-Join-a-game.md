@@ -1,5 +1,5 @@
 # Functional requirement
-Mobile app REQ-4
+[Mobile app req-4](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Functional-requirements#mobileapp)
 # Use case description
 Mobile application user joins a game.
 # The goal of the use case
