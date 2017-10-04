@@ -1,5 +1,5 @@
 # Functional requirement
-REQ-3
+[Webapp req-3](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Functional-requirements#webapp)
 # Use case description
 Adding a new destination point
 # The goal of the use case
