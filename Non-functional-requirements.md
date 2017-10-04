@@ -1,6 +1,7 @@
 # Web application
 1. If the administrator sends an email to a user in the web application, the email should be delivered in less than 10 seconds.
 2. The web application should support Google Chrome version 50 or newer version.
+3. The web application should support sceen resolutions from 1280x720 to 2560x1440.
 
 # Mobile application
 3. If the user has turned on notifications from the mobile application, then the user will be notified when they are in a destination point's radius of ~10 km.
