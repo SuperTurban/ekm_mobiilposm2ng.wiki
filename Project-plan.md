@@ -65,4 +65,5 @@
 
 # Scope
 [Mob app REQ-1](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/6) 4h
+
 [Mob app REQ-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/7) 9h
