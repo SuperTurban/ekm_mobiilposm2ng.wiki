@@ -4,6 +4,8 @@ Mobile app REQ-4
 Mobile application user joins a game.
 # The goal of the use case
 To join a game.
+# Primary actor
+The end user
 # Preconditions
 1. Mobile application is opened
 1. When the user opens the app the first time then they have done the following:
