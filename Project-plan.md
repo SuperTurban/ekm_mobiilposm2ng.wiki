@@ -41,22 +41,25 @@
 **How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc)?**
 * There is going to be a project lead for the web (Tambet) and the Android (Kuldar) application development. 
 * The project lead (Kuldar) is going to assign tasks.
-* All 4 team members will take part in developing the system in the second iteration.
+* All 4 team members will take part in developing the system.
 * The team member who is assigned a task is responsible for getting it done.
 * The assignee can ask questions from any other team members in case they run into difficulties.
-* All the code will be reviewed (Meeri) and verified by the project lead (Kuldar)
-* 
+* All the code will be reviewed (Meeri) and verified by the project lead (Kuldar).
+* The code will be published for customer verification.
 
 **When do you consider something ready to be published to the customer for review?**
 * A functionality is ready to be published when all team members have tested it and verified it.
 * A functionality is ready to be published if all other functionalities that it depends on, have been implemented.
 
 **How do you gather feedback from the customer and/or end users?**
-*
+* We will notify the customer after every release and send a description what functionalities we have added.
+* The customer lets us know what functionalities are working according to the plan and his/her specifications.
+* The first versions of the app are tested by the team members and the customer.
+* The later versions of the app are tested by the friends of the team to get additional info from PHOSITAs.
 
 **What is the definition of DONE on a task?**
 * The functionality works as expected.
 * The functionality is manually tested by all team members and the customer.
-* The functionality is up in the server.
+* The functionality is up on the server.
 
 # Scope
