@@ -23,9 +23,6 @@ The web application user
 4. Uses clicks on "Salvesta".
 5. User is redirected to a new webpage which contains:
    1. All the information that the user added in the CNG view.
-   2. A button "Lisa foto".
-   3. A button "Lisa pärimuslugu".
-   4. A button "Lisa helisalvestis".
 # Alternate flows
 ## Alternate flow 1 (AF-1)
 1. Same as BF
