@@ -52,6 +52,7 @@
 * A functionality is ready to be published if all other functionalities that it depends on, have been implemented.
 
 **How do you gather feedback from the customer and/or end users?**
+* During the regular meetups we will confirm whether the customer is satisfied thus far
 * We will notify the customer after every release and send a description what functionalities we have added.
 * The customer lets us know what functionalities are working according to the plan and his/her specifications.
 * The first versions of the app are tested by the team members and the customer.
