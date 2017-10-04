@@ -1,13 +1,16 @@
 # Roles
 * **Tambet**
 1. Client interactions
+1. Project lead: web application
 1. Project management
 1. Testing
 1. Documentation
 * **Meeri**
 1. Documentation
 1. Testing
+1. Code verifying
 * **Kuldar**
+1. Project lead: general and mobile app
 1. Back-end code
 1. System administration
 * **Joel**
@@ -27,19 +30,22 @@
 # Work processes
 **How and using what materials the customer is going to understand what you are going to build?**
 * We will show and explain the customer what we have done before the end of each iteration.
+* Customer has some hands-on experience by designing the web page application with draw.io or another similar program. 
 
 **How do you determine that the customer is accepting your solution proposal?**
 * After setting up system requirements and project vision, we meet up with the client and ask for verification. We will discuss our solution with the client and take notes from them in case there are proposals from the client that were not brought up in the first interview.
+* If any functionalities are finished, we ask for the feedback in order to keep on track.
 * We will ask client questions regularly in case we come across any while implementing the system.
 
+
 **How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc)?**
-* There is going to be a project lead for web and Android application development. 
-* The project leads is going to assign tasks.
+* There is going to be a project lead for the web (Tambet) and the Android (Kuldar) application development. 
+* The project lead (Kuldar) is going to assign tasks.
 * All 4 team members will take part in developing the system in the second iteration.
 * The team member who is assigned a task is responsible for getting it done.
 * The assignee can ask questions from any other team members in case they run into difficulties.
-*
-*
+* All the code will be reviewed (Meeri) and verified by the project lead (Kuldar)
+* 
 
 **When do you consider something ready to be published to the customer for review?**
 * A functionality is ready to be published when all team members have tested it and verified it.
