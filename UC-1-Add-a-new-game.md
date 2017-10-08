@@ -1,17 +1,17 @@
-# Functional requirement
+**Functional requirement**
 [Webapp req-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Functional-requirements#webapp)
-# Use case description
+**Use case description**
 Adding a new game.
-# The goal of the use case
+**The goal of the use case**
 To add a new game.
-# Primary actor
+**Primary actor**
 The web application user
-# Preconditions
+**Preconditions**
 1. User is logged into the web application
 2. The main page of the web application is opened.
-# Trigger
-* The user wants/needs to add a new game.
-# Basic flow (BF)
+**Trigger**
+The user wants/needs to add a new game.
+### Basic flow (BF)
 1. User clicks on button "Lisa uus mäng".
 2. A new webpage, create new game view (CNG view), is opened which contains:
    1. A textfield for game title.
@@ -23,8 +23,8 @@ The web application user
 4. Uses clicks on "Salvesta".
 5. User is redirected to a new webpage which contains:
    1. All the information that the user added in the CNG view.
-# Alternate flows
-## Alternate flow 1 (AF-1) "There are no points of interests to choose"
+### Alternative flows
+#### Alternative flow 1 (AF-1) "There are no points of interests to choose"
 1. Same as BF
 2. A new webpage, create new game view (CNG view), is opened which contains:
    1. Same as BF.
@@ -32,14 +32,14 @@ The web application user
    3. The dropdown of points of interests contains no values.
    4. Same as BF.
    5. Same as BF.
-3. User inserts a game title and description.
-4. User clicks on "Salvesta".
+3. The user inserts a game title and description.
+4. The user clicks on "Salvesta".
 5. An error message appears saying "Please choose a valid point of interest!".
-## Alternate flow 2 (AF-2) "Cancelling the game creation"
+#### Alternative flow 2 (AF-2) "Cancelling the game creation"
 1. Same as BF.
 2. Same as BF.
 3. Same as BF.
-4. User clicks on "Tühista".
-5. User is redirected to the main page of web application.
-# Postcondition
+4. The user clicks on "Tühista".
+5. The user is redirected to the main page of the web application.
+**Postcondition**
 The game is saved to the database with valid information.
