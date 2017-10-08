@@ -1,20 +1,26 @@
 **Functional requirement**
+
 [Webapp req-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Functional-requirements#webapp)
 
 **Use case description**
+
 Adding a new game.
 
 **The goal of the use case**
+
 To add a new game.
 
 **Primary actor**
+
 The web application user
 
 **Preconditions**
+
 1. User is logged into the web application
 2. The main page of the web application is opened.
 
 **Trigger**
+
 The user wants/needs to add a new game.
 
 ### Basic flow (BF)
@@ -47,5 +53,7 @@ The user wants/needs to add a new game.
 3. Same as BF.
 4. The user clicks on "Tühista".
 5. The user is redirected to the main page of the web application.
+
 **Postcondition**
+
 The game is saved to the database with valid information.
