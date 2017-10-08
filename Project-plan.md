@@ -24,7 +24,7 @@
 
 # Planned talks/meetups with the client
 * 24.09.2017 Skype talk [protocol](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/EKM_koosolek1.doc)
-* 27.09.2017 meetup
+* 27.09.2017 meetup [protocol](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/EKM_koosolek2.doc)
 * 16.10.2017 meetup
 
 # Work processes
