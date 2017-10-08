@@ -26,7 +26,7 @@ Adding a new game.
 1. User inserts a game title, description and chooses at least one point of interest.
 1. Uses clicks on "Salvesta".
 1. User is redirected to a new webpage, which contains:
-All the information that the user added in the CNG view.
+   1. All the information that the user added in the CNG view.
    1. A button "Muuda" next to every added game.
    1. A button "Kustuta" next to every added game.
    1. A button "Lisa uus mäng".
@@ -43,5 +43,14 @@ All the information that the user added in the CNG view.
 3. Same as BF.
 4. The user clicks on "Tühista".
 5. The user is redirected to the main page of the web application and no new games appear to the list.
+#### Alternative flow 3 (AF-3)
+* Trigger: Admin has clicked on "Muuda" button in the main application next to a game that needs to be edited.
+1. Trigger takes to a new webpage, edit destination point view (CND view), is opened which contains (partially) prefilled. fields as in BF-1.
+1. Admin can insert or change the existing information.
+1. Same as BF.
+1. Same as BF.
+#### Alternative flow 4 (AF-4)
+* Trigger: Admin has clicked on "Kustuta" button in the main application next to a game that needs to be deleted.
+1. The game has been removed from the list of the games.
 
 **Postcondition:** The game is saved to the database with valid information.
