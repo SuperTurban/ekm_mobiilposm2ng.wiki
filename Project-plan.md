@@ -76,7 +76,8 @@
 
 [Mob app Req-3 server side](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/13) 13h
 
-[Mob app REQ-2] (https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/15) 15h
+[Mob app REQ-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/15) 15h
+
 **Iteration 2**
 
 **Iteration 3**
