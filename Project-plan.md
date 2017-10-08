@@ -64,10 +64,16 @@
 * The functionality is up on the server.
 
 # Scope
+**Iteration 1**
+
 [Web app REQ-1](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/6) 4h
 
 [Web app REQ-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/7) 9h
 
 [Mob app REQ-1](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/8) 5h
 
+**Iteration 2**
+
+**Iteration 3**
+**Iteration 4**
 - TO DO
