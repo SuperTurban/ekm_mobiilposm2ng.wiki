@@ -9,7 +9,9 @@
 
 **Preconditions:**
 1. Admin is logged into the web application
+
 **Trigger:** Admin clicks on a "Lisa uus punkt" button in the web application.
+
 ### Basic flow (BF)
 1. Trigger takes to a new webpage, create new destination point view (CND view), is opened which contains:
    1. A mandatory text field for destination point name.
