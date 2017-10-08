@@ -1,10 +1,6 @@
-**Functional requirement**
+**Functional requirement:** [Webapp req-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Functional-requirements#webapp)
 
-[Webapp req-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Functional-requirements#webapp)
-
-**Use case description**
-
-Adding a new game.
+**Use case description:** Adding a new game.
 
 **The goal of the use case:** To add a new game.
 
