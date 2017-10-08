@@ -14,12 +14,12 @@
 
 ### Basic flow (BF)
 1. Trigger takes to a new webpage, create new destination point view (CND view), is opened which contains:
-   1. A mandatory text field for destination point name.
-   1. A mandatory text field for an introductory description for the point.
+   1. A mandatory textfield for destination point name.
+   1. A mandatory textfield for an introductory description for the point.
    1. An upload field for uploading an image or audio files.
-   1. A text field for question about the destination point
-   1. A text field for extra text information.
-   1. A text field for the answer of the question.
+   1. A textfield for question about the destination point
+   1. A textfield for extra text information.
+   1. A textfield for the answer of the question.
    1. A map, where admin can choose the destination's point coordinate (mandatory)
    1. A button "Salvesta".
    1. A button "Tühista".
