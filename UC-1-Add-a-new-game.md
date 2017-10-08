@@ -8,7 +8,7 @@ Adding a new game.
 
 **The goal of the use case:** To add a new game.
 
-**Primary actor:**The web application user
+**Primary actor:** The web application user
 
 **Preconditions:**
 1. User is logged into the web application
