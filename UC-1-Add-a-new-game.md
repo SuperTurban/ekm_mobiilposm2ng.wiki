@@ -6,22 +6,15 @@
 
 Adding a new game.
 
-**The goal of the use case**
+**The goal of the use case:** To add a new game.
 
-To add a new game.
+**Primary actor:**The web application user
 
-**Primary actor**
-
-The web application user
-
-**Preconditions**
-
+**Preconditions:**
 1. User is logged into the web application
 2. The main page of the web application is opened.
 
-**Trigger**
-
-The user wants/needs to add a new game.
+**Trigger:** Admin clicks on a "Lisa uus mäng" button in the web application.
 
 ### Basic flow (BF)
 1. User clicks on button "Lisa uus mäng".
