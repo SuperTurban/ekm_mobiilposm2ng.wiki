@@ -53,5 +53,4 @@
 * Trigger: Admin has clicked on "Kustuta" button in the main application next to a point that needs to be deleted.
 1. The point has been removed from the list of the points.
 
-#### Postcondition
-Destination point is saved to the database.
+#### Postcondition: Destination point is saved to the database.
