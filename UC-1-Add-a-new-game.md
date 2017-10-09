@@ -14,13 +14,13 @@
 
 ### Basic flow (BF)
 1. Trigger takes to a new webpage, create new game view (CNG view), is opened which contains:
-   1. A textfield for the game title.
-   1. A textfield for the game description.
-   1. A dropdown containing all the points of interests in the database.
+   1. A mandatory textfield for the game title.
+   1. A non-mandatory textfield for the game description.
+   1. A mandatory dropdown containing all the points of interests in the database.
    1. A button "Salvesta".
    1. A button "Tühista".
-1. User inserts a game title, description and chooses at least one point of interest.
-1. Uses clicks on "Salvesta".
+1. User inserts all info.
+1. Uses clicks on "Salvesta". (If mandatory fields are empty, then an error message is displayed after clicking "Salvesta")
 1. User is redirected to a new webpage, which contains:
    1. All the information that the user added in the CNG view.
    1. A button "Muuda" next to every added game.
