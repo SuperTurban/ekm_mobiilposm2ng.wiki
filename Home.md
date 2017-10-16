@@ -1,5 +1,7 @@
 Welcome to the ekm_mobiilposm2ng wiki!
-[Kujundus](https://drive.google.com/file/d/0B_I29lJG2gL8MENrLUpOdzJMWnFLcFgxTnoxUEZnSGI3UTFz/view?usp=sharing)
+
+
+# [Kujundus](https://drive.google.com/file/d/0B_I29lJG2gL8MENrLUpOdzJMWnFLcFgxTnoxUEZnSGI3UTFz/view?usp=sharing)
 
 
 # [Project proposal](https://courses.cs.ut.ee/MTAT.03.138/2017_fall/uploads/Main/Mobiilpositsioneerimisel.pdf)
