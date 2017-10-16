@@ -7,8 +7,8 @@ Welcome to the ekm_mobiilposm2ng wiki!
 # [Project proposal](https://courses.cs.ut.ee/MTAT.03.138/2017_fall/uploads/Main/Mobiilpositsioneerimisel.pdf)
 
 ## Deadlines
-* 25 September: 1st iteration (two weeks)
-* 16 October: 2nd iteration (three weeks)
+* 09 October: 1st iteration (two weeks)
+* 23 October: 2nd iteration (three weeks)
 * 13 November: 3rd iteration (four weeks)
 * 11 December: 4th iteration (four weeks)
 
