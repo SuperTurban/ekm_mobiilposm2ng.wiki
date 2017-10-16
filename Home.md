@@ -1,5 +1,6 @@
 Welcome to the ekm_mobiilposm2ng wiki!
 
+# [Mobile app repo](https://github.com/kuldar-daniel/ekmApp_android)
 
 # [Kujundus](https://drive.google.com/file/d/0B_I29lJG2gL8MENrLUpOdzJMWnFLcFgxTnoxUEZnSGI3UTFz/view?usp=sharing)
 
