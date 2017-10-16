@@ -66,6 +66,7 @@
 
 # Scope
 **Iteration 1**
+**Iteration 2**
 
 [Web app REQ-1](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/6) 5h
 
@@ -75,13 +76,9 @@
 
 [Web app REQ-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/12) 7h
 
-
-
 [Mob app REQ-3 server side](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/13) 13h
 
 [Mob app REQ-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/15) 15h
-
-**Iteration 2**
 
 **Iteration 3**
 
