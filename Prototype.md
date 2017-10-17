@@ -9,8 +9,10 @@ This page contains mockups of the mobile application.
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/master/mockups/view2.png)
 
 **View 3**: Joining/quitting a game.
+![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/master/mockups/view3.png)
 
 **View 4**: User clicks on a destination point.
+![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/master/mockups/view4.png)
 
 **View 5**: Getting information and a task when the user reaches a destination point.
 
