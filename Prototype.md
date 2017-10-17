@@ -1,4 +1,5 @@
 This page contains mockups of the mobile application.
+Mockups are made using the draw.io tool.
 
 **Ideas proposed by the customer**: ["Mobiiliäpi disain"](https://drive.google.com/file/d/0B_I29lJG2gL8MENrLUpOdzJMWnFLcFgxTnoxUEZnSGI3UTFz/view)
 
