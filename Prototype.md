@@ -1,1 +1,13 @@
-The mockups will be here.
+**View 1**: Signing up in the mobile application.
+
+**View 2**: Map with destination points (Presumes that the user has already joined games)
+* The sidebar opens when the user swipes to the right on the screen.
+* The sidebar closes when the user swipes to the left on the screen.
+
+**View 3**: Joining/quitting a game.
+
+**View 4**: User clicks on a destination point.
+
+**View 5**: Getting information and a task when the user reaches a destination point.
+
+**View 6**: Leaderboard.
