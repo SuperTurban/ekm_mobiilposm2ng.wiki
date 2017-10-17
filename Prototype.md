@@ -12,6 +12,7 @@ Mockups are made using the draw.io tool.
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/master/mockups/view2.png)
 
 **View 3**: Joining/quitting a game.
+[Use case 3](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-3-Join-a-game)
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/master/mockups/view3.png)
 
 **View 4**: User clicks on a destination point.
