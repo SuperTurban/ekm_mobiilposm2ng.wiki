@@ -1,3 +1,5 @@
+This page contains mockups of the mobile application.
+
 **View 1**: Signing up in the mobile application.
 
 **View 2**: Map with destination points (Presumes that the user has already joined games)
