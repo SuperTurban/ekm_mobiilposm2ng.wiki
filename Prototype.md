@@ -17,6 +17,8 @@ Mockups are made using the draw.io tool.
 **View 4**: User clicks on a destination point.
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/master/mockups/view4.png)
 
-**View 5**: Getting information and a task when the user reaches a destination point.
+**View 5**: First view of the popup, which opens when the player has reached a destination point.
 
-**View 6**: Leaderboard.
+**View 6**: Second view of the popup, which opens when the player has clicked "Continue" in view 5.
+
+**View 7**: Leaderboard.
