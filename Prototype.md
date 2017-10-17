@@ -6,6 +6,7 @@ This page contains mockups of the mobile application.
 **View 2**: Map with destination points (Presumes that the user has already joined games)
 * The sidebar opens when the user swipes to the right on the screen.
 * The sidebar closes when the user swipes to the left on the screen.
+![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/master/mockups/view2.png)
 
 **View 3**: Joining/quitting a game.
 
