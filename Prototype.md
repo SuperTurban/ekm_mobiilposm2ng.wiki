@@ -1,6 +1,6 @@
 This page contains mockups of the mobile application.
 
-**Ideas proposed by the customer**: [pdf file](https://drive.google.com/file/d/0B_I29lJG2gL8MENrLUpOdzJMWnFLcFgxTnoxUEZnSGI3UTFz/view)
+**Ideas proposed by the customer**: ["Mobiiliäpi disain"](https://drive.google.com/file/d/0B_I29lJG2gL8MENrLUpOdzJMWnFLcFgxTnoxUEZnSGI3UTFz/view)
 
 **View 1**: Signing up in the mobile application.
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/master/mockups/view1.png)
