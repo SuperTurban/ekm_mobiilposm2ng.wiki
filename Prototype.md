@@ -25,3 +25,4 @@ Mockups are made using the draw.io tool.
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/master/mockups/view6.png)
 
 **View 7**: Leaderboard.
+![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/master/mockups/view7.png)
