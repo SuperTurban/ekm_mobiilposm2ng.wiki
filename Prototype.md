@@ -19,7 +19,9 @@ Mockups are made using the draw.io tool.
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/master/mockups/view4.png)
 
 **View 5**: First view of the popup, which opens when the player has reached a destination point.
+![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/master/mockups/view5.png)
 
 **View 6**: Second view of the popup, which opens when the player has clicked "Continue" in view 5.
+![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/master/mockups/view6.png)
 
 **View 7**: Leaderboard.
