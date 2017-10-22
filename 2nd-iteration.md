@@ -8,6 +8,6 @@
 
 * [Release notes](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Release-notes)
 
-###Continuous Integration
+### Continuous Integration
 When new code is pushed to this repo's master branch, it gets automatically pulled to Heroku, where it gets built and deployed.
 
