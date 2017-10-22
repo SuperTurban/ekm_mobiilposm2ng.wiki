@@ -1,14 +1,14 @@
 ## Webapp
-1. Administrator should be able to log in. [UC-1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-1-Add-a-new-game) [UC-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-2--adding-a-new-destination-point)
-1. Administrator should be able to create games. [UC-1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-1-Add-a-new-game) 
-1. Administrator should be able to create destinations and add destinations to a game. [UC-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-2--adding-a-new-destination-point) 
-1. Administrator should be able to select coordinates from a map. [UC-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-2--adding-a-new-destination-point)
-1. Challenges are questions or some other tasks like uploading a photo(?). Questions have answers, that administrator should be able to enter. [UC-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-2--adding-a-new-destination-point)
-1. Administrator should be able to edit destinations. [UC-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-2--adding-a-new-destination-point)
-1. Administrator should be able to activate/deactivate games. [UC-1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-1-Add-a-new-game) 
-1. Administrator should be able to see leaderboards.
-1. Administrator should be able to log out. [UC-1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-1-Add-a-new-game) [UC-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-2--adding-a-new-destination-point)
-1. Administrator should be able to get the contacts of a user.
+1. Administrator should be able to log in. [UC-1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-1---add-a-new-game) [UC-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-2---add-a-new-destination-point)
+1. Administrator should be able to create games. [UC-1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-1---add-a-new-game) 
+1. Administrator should be able to create destinations and add destinations to a game. [UC-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-2---add-a-new-destination-point) 
+1. Administrator should be able to select coordinates from a map. [UC-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-2---add-a-new-destination-point)
+1. Challenges are questions or some other tasks like uploading a photo(?). Questions have answers, that administrator should be able to enter. [UC-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-2---add-a-new-destination-point)
+1. Administrator should be able to edit destinations. [UC-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-2---add-a-new-destination-point)
+1. Administrator should be able to activate/deactivate games. [UC-1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-1---add-a-new-game) 
+1. Administrator should be able to see leaderboards. [UC-5.1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-51---checking-the-leaderboard-on-the-webapp)
+1. Administrator should be able to log out. [UC-1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-1---add-a-new-game) [UC-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-2---add-a-new-destination-point)
+1. Administrator should be able to get the contacts of a user. [UC-5.1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-51---checking-the-leaderboard-on-the-webapp)
 
 ## Mobile application
 1. User shall choose a username and an email when opening the app the first time.
