@@ -63,6 +63,8 @@
 **Postcondition:** The game is saved to the database with valid information.
 ## UC-2 - Add a new destination point
 
+[Tasks](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=label%3AUC-1%20)
+
 **Functional requirements**
 [Webapp req-3](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Functional-requirements#webapp)
 
@@ -131,6 +133,7 @@
 
 **Postcondition:** Destination point is saved to the database.
 
+[Tasks](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=label%3AUC-2%20)
 
 ## UC-3 - Join a game
 
@@ -172,6 +175,8 @@
 
 **Postconditions:** The user can see the joined game's destination points. [View 1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
 
+[Tasks](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=label%3AUC-3%20)
+
 ## UC-4 - Solving a task in a point of destination
 **Functional requirement:** [Mobile application req-6 & req-10.](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Functional-requirements#mobile-application)
 
@@ -200,6 +205,8 @@
 
 **Postcondition:** The user gets points for the completed tasks and for compleating the destination. The destination point is marked as completed
 
+[Tasks](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=label%3AUC-4%20)
+
 ## UC-5.1 - Checking the leaderboard on the webapp
 **Functional requirement:** [Webapp req-8](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Functional-requirements#webapp)
 
@@ -220,6 +227,8 @@
 1. Clicking on a certain leaderboard takes to a new webpage, which has a list of users with their emails and scores, starting with the highest score and ending with lowest. If no one has started that game, the leaderboard is empty.
 
 **Postcondition:** The admin sees the current leaderboard and is able to contact the users.
+
+[Tasks](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=label%3AUC-5.1%20)
 
 ## UC-5.2 - Checking the leaderboard on the mobile app
 **Functional requirement:** [Mobile application req-5.](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Functional-requirements#mobile-application)
@@ -246,3 +255,5 @@
 1. Swiping right of left switches between leaderboards, showing overall leaderboard and all the other games' leaderboards top 10 players.
 
 **Postcondition:** The user can check the leaderboards and his/her position on it.
+
+[Tasks](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=label%3AUC-5.2%20)
