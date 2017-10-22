@@ -3,3 +3,5 @@
 * [Detailed requirements](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases)
 
 * [UI wireframes/mockups](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
+
+* [Release notes](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Release-notes)
