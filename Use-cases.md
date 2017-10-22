@@ -34,7 +34,7 @@
 
 **Alternative flow 1 (AF-1)** "There are no points of interests to choose"
 
-1. A new webpage, create new game view (CNG view), is opened, but no the dropdown of points of interests contains no values.
+1. A new webpage, create new game view (CNG view), is opened, but the dropdown of points of interests contains no values.
 1. The user inserts a game title and description.
 1. The user clicks on "Salvesta".
 1. An error message appears saying "Please choose a valid point of interest!".
@@ -110,7 +110,6 @@
 2. Admin does not enter anything on some of the mandatory fields or inserts incorrect input.
 3. Admin clicks "Salvesta".
 4. The admin is shown corresponding error message on the same page.
-5. An error message appears saying "Please choose a valid point of interest!".
 
 **Alternative flow 2 (AF-2)** "Canceling the point creation"
 
@@ -148,22 +147,15 @@
 
 **Preconditions**
 1. Mobile application is opened
-1. When the user opens the app the first time they have done the following: [View 1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
-   1. The user has inserted a username and an email address
-   1. Has accepted terms and conditions
-   1. The user has clicked a button "Alusta".
-1. The user is on the main page of the mobile application which contains a map with a sidebar.
-1. The user swipes to the right on the screen and the sidebar menu opens. [View 2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
+1. When the user opens the app the first time they have entered a username (mandatory), email address (mandatory) and clicked "Alusta".
+1. The user is on the main page of the mobile application which contains a map.
+1. The user swipes to the right and the sidebar menu opens. [View 2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
 
-**Trigger:** User clicks on "Join games" in the sidebar menu.
+**Trigger:** User clicks on "Liitu mängudega" in the sidebar menu.
 
 **Basic flow (BF)**
-1. A list of games is displayed, each item contains: [View 3](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
-   1. A radiobutton
-   1. A title
-   1. A game description (which is visible only after the user has clicked on the game title)
-1. User clicks on the radiobutton of their chosen game.
-1. User swipes to the right to open the sidebar menu and clicks "Open map".
+1. A page of a game is opened which contains a title, short description and a button "Mängi".
+1. User clicks on "Mängi".
 
 **Alternative flows**
 
@@ -173,6 +165,13 @@
 1. No games can be selected.
 1. Same as BF
 1. Same as BF.
+
+**Alternate flow 1 (AF-2)** "User joins 2 games"
+
+1. Same as BF.
+2. Same as BF.
+3. User swipes to the left and a new game page is opened.
+4. User clicks on "Mängi".
 
 **Postconditions:** The user can see the joined game's destination points. [View 1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
 
