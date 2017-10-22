@@ -124,7 +124,7 @@
 1. Same as BF.
 1. Same as BF.
 
-**Alternative flow 4 (AF-4)** "Deleting a point"
+**Alternative flow 4 (AF-4)** "Deleting an existing point"
 
 * Trigger: Admin has clicked on "Kustuta" button in the main application next to a point that needs to be deleted.
 1. The point has been removed from the list of the points.
