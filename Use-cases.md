@@ -61,9 +61,10 @@
 1. The game has been removed from the list of the games.
 
 **Postcondition:** The game is saved to the database with valid information.
-## UC-2 - Add a new destination point
 
 [Tasks](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=label%3AUC-1%20)
+
+## UC-2 - Add a new destination point
 
 **Functional requirements**
 [Webapp req-3](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Functional-requirements#webapp)
