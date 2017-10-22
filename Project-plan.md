@@ -1,4 +1,4 @@
-# Roles
+## Roles
 * **Tambet**
 1. Client interactions
 1. Project lead: web application
@@ -18,17 +18,18 @@
 1. Front-end code
 1. UX
 
-# Communication means
+## Communication means
 * In-house communication: Facebook, Skype and regular meetups if agreed beforehand.
 * Client communication: Email, Skype and regular meetups.
 
-# Planned talks/meetups with the client
+## Planned talks/meetups with the client
 * 24.09.2017 Skype talk [protocol](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/EKM_koosolek1.doc)
 * 27.09.2017 meetup [protocol](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/EKM_koosolek2.doc)
 * 16.10.2017 meetup [protocol](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/EKM_koosolek2
 3.odt)
+* meetup after the completion of 2nd iteration
 
-# Work processes
+## Work processes
 **How and using what materials the customer is going to understand what you are going to build?**
 * We will show and explain the customer what we have done before the end of each iteration.
 * Customer has some hands-on experience by designing the web page application with draw.io or another similar program. 
@@ -64,8 +65,10 @@
 * The functionality is manually tested by all team members and the customer.
 * The functionality is up on the server.
 
-# Scope
+## Scope
 [Iteration 1](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=milestone%3A%22Iteration%201%22%20)
 
 [Iteration 2](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=milestone%3A%22Iteration%202%22%20-label%3A%22Functional%20requirement%20%2F%20supertask%22%20-label%3A%22wontfix%22%20)
+
+
 
