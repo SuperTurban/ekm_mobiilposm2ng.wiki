@@ -146,6 +146,7 @@
 1. Mobile application is opened
 1. When the user opens the app the first time they have done the following: [View 1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
    1. The user has inserted a username and an email address
+   1. Has accepted terms and conditions
    1. The user has clicked a button "Alusta".
 1. The user is on the main page of the mobile application which contains a map with a sidebar.
 1. The user swipes to the right on the screen and the sidebar menu opens. [View 2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
@@ -184,6 +185,7 @@
 1. The mobile app is opened
 1. When the user opens the app the first time they have done the following:
    1. The user has inserted a username and an email address
+   1. Has accepted terms and conditions
    1. The user has clicked a button "Alusta".
 1. The user has selected at least one game to play
 1. The user has reached the destination.
@@ -232,6 +234,7 @@
 1. The mobile app is opened
 1. When the user opens the app the first time they have done the following:
    1. The user has inserted a username and an email address
+   1. Has accepted terms and conditions
    1. The user has clicked a button "Alusta".
 1. The user is on the main page of the mobile application which contains a map with a sidebar.
 1. The user swipes to the right on the screen and the sidebar menu opens. [View 2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
