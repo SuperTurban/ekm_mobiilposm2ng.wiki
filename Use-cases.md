@@ -1,4 +1,4 @@
-### UC-1 - Add a new game
+## UC-1 - Add a new game
 **Functional requirement:** [Webapp req-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Functional-requirements#webapp)
 
 **Use case description:** Adding a new game.
@@ -61,7 +61,7 @@
 1. The game has been removed from the list of the games.
 
 **Postcondition:** The game is saved to the database with valid information.
-### UC-2 - Add a new destination point
+## UC-2 - Add a new destination point
 
 **Functional requirements**
 [Webapp req-3](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Functional-requirements#webapp)
@@ -132,7 +132,7 @@
 **Postcondition:** Destination point is saved to the database.
 
 
-### UC-3 - Join a game
+## UC-3 - Join a game
 
 **Functional requirement:** [Mobile application req-4](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Functional-requirements#mobile-application)
 
