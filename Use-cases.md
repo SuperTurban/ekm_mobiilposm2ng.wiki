@@ -239,7 +239,7 @@
 **Trigger:** The end user clicks on an "Edetabelid" button in the sidebar.
 
 **Basic flow (BF)**
-1. Trigger takes to a new page, where there is a list of the overall leaderboard. His/her user is highlighted.
-1. Swiping right of left switches between leaderboards, showing overall leaderboard and all the selected games' leaderboards.
+1. Trigger takes to a new page, where there is a list of the overall leaderboard's top 10 players usernames and score.
+1. Swiping right of left switches between leaderboards, showing overall leaderboard and all the other games' leaderboards top 10 players.
 
-**Postcondition:** The user can check the leaderboards and his/her pasition on it.
+**Postcondition:** The user can check the leaderboards and his/her position on it.
