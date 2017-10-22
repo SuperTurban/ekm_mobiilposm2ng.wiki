@@ -1,6 +1,8 @@
 ###  Iteration 1
 Live environment: [https://ekmweb.herokuapp.com/](https://ekmweb.herokuapp.com/)
 
+Access the mobile application: ...
+
 Features:
 * bla
 * bla
