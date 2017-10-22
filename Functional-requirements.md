@@ -27,4 +27,4 @@
 1. User should be able to re-play and scroll the audio clip.
 1. When the user has reached a destination point, the user should be able to see (a) picture(s) about the destination point. [UC-4](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-4---solving-a-task-in-a-point-of-destination)
 1. User should be able to get a task after the information is skipped by the user (All possible task types are defined in functional requirements of the web application). [UC-4](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-4---solving-a-task-in-a-point-of-destination)
-1. If the user has chosen game(s), the destination points of the game(s) appear on the map. Points from different games have different colors/symbols.
+1. If the user has chosen game(s), the destination points of the game(s) appear on the map. Points from different games have different colors/symbols. [UC-3](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-3---
