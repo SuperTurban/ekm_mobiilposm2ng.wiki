@@ -7,8 +7,8 @@
 **Primary actor:** The web application user
 
 **Preconditions:**
-1. User is logged into the web application
-2. The main page of the web application is opened, where there are buttons to add new game, add new points and list of games.
+1. Administrator is logged into the web application
+2. The main page of the web application is opened, where there are buttons to log out ("Välju"), to add a new game ("Lisa uus mäng"), add new points ("Lisa uus punkt") and list of games (after every game in the list, there are buttons "Muuda", "Kustuta" ja "Aktiveeri/deaktiveeri"). 
 
 **Trigger:** Admin clicks on a "Lisa uus mäng" button in the web application.
 
