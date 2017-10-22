@@ -29,6 +29,7 @@
    1. A button "Kustuta" next to every added game.
    1. A button "Lisa uus mäng".
    1. A button "Tagasi esilehele".
+
 **Alternative flows**
 
 **Alternative flow 1 (AF-1)** "There are no points of interests to choose"
@@ -53,6 +54,7 @@
 1. Admin can insert or change the existing information.
 1. Same as BF.
 1. Same as BF.
+
 **Alternative flow 4 (AF-4)** "Deleting an existing game"
 
 * Trigger: Admin has clicked on "Kustuta" button in the main application next to a game that needs to be deleted.
