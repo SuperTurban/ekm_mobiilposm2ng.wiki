@@ -18,7 +18,7 @@
    1. If the user has completed a task in a point of destination, then the point of interest will not be displayed on the map. [UC-4](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-4---solving-a-task-in-a-point-of-destination)
 1. When the user clicks on a point of destination, a popup appears which contains a title, photo and a short description of the place.
 1. User should be able to join at least one game. [UC-3](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-3---join-a-game)
-1. User should be able to see a real-time leaderboard for each game.
+1. User should be able to see a real-time leaderboard for each game. [UC5.2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-52---checking-the-leaderboard-on-the-mobile-app)
    1. User doesn't have to join any games in order to see the leaderboards.
    1. A leaderboard contains top 10 users who have gathered the most points in a game.
    1. The leaderboard contains information: user's username and their points.
