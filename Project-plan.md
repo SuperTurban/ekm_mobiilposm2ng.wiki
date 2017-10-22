@@ -65,21 +65,9 @@
 * The functionality is up on the server.
 
 # Scope
-**Iteration 1**
+[Iteration 1](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=is%3Aissue%20milestone%3A%22Iteration%201%22%20)
 
-**Iteration 2**
-
-[Web app REQ-1](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/6) 5h
-
-[Web app REQ-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/7) 10h
-
-[Mob app REQ-1](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/8) 6h
-
-[Web app REQ-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/12) 7h
-
-[Mob app REQ-3 server side](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/13) 13h
-
-[Mob app REQ-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/15) 15h
+[Iteration 2](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=milestone%3A%22Iteration%202%22%20-label%3A%22Grading%20criteria%22%20-label%3A%22Functional%20requirement%20%2F%20supertask%22%20-label%3A%22wontfix%22)
 
 **Iteration 3**
 
