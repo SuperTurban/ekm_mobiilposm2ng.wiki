@@ -11,7 +11,8 @@ Mockups are made using the draw.io tool.
 * The sidebar closes when the user swipes to the left on the screen.
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/master/mockups/view2.png)
 
-**View 3**: Joining/quitting a game.
+**View 3**: Joining/quitting a game. 
+* If the user is already joined the game, the there's a "Eemalda" button instead of "Mängi".
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/master/mockups/view3.png)
 
 **View 4**: User clicks on a destination point.
