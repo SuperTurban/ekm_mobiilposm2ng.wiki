@@ -5,11 +5,11 @@
 
 **The goal of the use case:** To add a new game.
 
-**Primary actor:** The web application user
+**Primary actor:** The web application user (admin).
 
 **Preconditions:**
 1. Administrator is logged into the web application
-2. The main page of the web application is opened, where there are buttons to log out ("Välju"), to add a new game ("Lisa uus mäng"), add new points ("Lisa uus punkt") and list of games (after every game in the list, there are buttons "Muuda", "Kustuta" and "Aktiveeri/deaktiveeri"). 
+2. The main page of the web application is opened, where there are buttons to log out ("Välju"), to check the leaderboard ("Edetabelid"), to add a new game ("Lisa uus mäng"), add new points ("Lisa uus punkt") and list of games (after every game in the list, there are buttons "Muuda", "Kustuta" and "Aktiveeri/deaktiveeri"). 
 
 **Trigger:** Admin clicks on a "Lisa uus mäng" button in the web application.
 
@@ -70,11 +70,11 @@
 
 **Goal:** To add a new destination point that can be used in games.
 
-**Primary actor:** Administrator
+**Primary actor:** The web application user (admin).
 
 **Preconditions:**
 1. Administrator is logged into the web application
-2. The main page of the web application is opened, where there are buttons to log out ("Välju"), to add a new game ("Lisa uus mäng"), add new points ("Lisa uus punkt") and list of games (after every game in the list, there are buttons "Muuda", "Kustuta" and "Aktiveeri/deaktiveeri"). 
+2. The main page of the web application is opened, where there are buttons to log out ("Välju"), to check the leaderboard ("Edetabelid"), to add a new game ("Lisa uus mäng"), add new points ("Lisa uus punkt") and list of games (after every game in the list, there are buttons "Muuda", "Kustuta" and "Aktiveeri/deaktiveeri"). 
 
 **Trigger:** Admin clicks on a "Lisa uus punkt" button in the web application.
 
@@ -140,14 +140,14 @@
 
 **The goal of the use case:** To join a game.
 
-**Primary actor:** The end user
+**Primary actor:** The mobile application user (end user).
 
 **Preconditions**
 1. Mobile application is opened
 1. When the user opens the app the first time they have done the following: [View 1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
    1. The user has inserted a username and an email address
-   1. The user has clicked a button "Continue".
-1. The user is on the main page of the mobile application which contains a map.
+   1. The user has clicked a button "Alusta".
+1. The user is on the main page of the mobile application which contains a map with a sidebar.
 1. The user swipes to the right on the screen and the sidebar menu opens. [View 2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
 
 **Trigger:** User clicks on "Join games" in the sidebar menu.
@@ -178,7 +178,7 @@
 
 **The goal of the use case:** User has solved a task by answering a question about the destination.
 
-**Primary actor:** The mobile application user.
+**Primary actor:** The mobile application user (end user).
 
 **Preconditions:**
 1. The mobile app is opened
@@ -197,3 +197,49 @@
 1. If the task is completed, "Edasi" button will appear which will close the pop-up window and the main map is seen. 
 
 **Postcondition:** The user gets points for the completed tasks and for compleating the destination. The destination point is marked as completed
+
+## UC-5.1 - Checking the leaderboard on the webapp
+**Functional requirement:** [Webapp req-8](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Functional-requirements#webapp)
+
+**Use case description:** Checking the leaderboard on the webapp
+
+**The goal of the use case:** Check the leaderboard and get information about the endusers
+
+**Primary actor:** The web application user (admin).
+
+**Preconditions:**
+1. Administrator is logged into the web application
+2. The main page of the web application is opened, where there are buttons to log out ("Välju"), to check the leaderboard ("Edetabelid"), to add a new game ("Lisa uus mäng"), add new points ("Lisa uus punkt") and list of games (after every game in the list, there are buttons "Muuda", "Kustuta" and "Aktiveeri/deaktiveeri"). 
+
+**Trigger:** Admin clicks on an "Edetabelid" button in the web application.
+
+**Basic flow (BF)**
+1. Trigger takes to a new webpage, where there is a list of leaderboards of every existing game plus an overall leaderboard.
+1. Clicking on a certain leaderboard takes to a new webpage, which has a list of users with their emails and scores, starting with the highest score and ending with lowest. If no one has started that game, the leaderboard is empty.
+
+**Postcondition:** The admin sees the current leaderboard and is able to contact the users.
+
+## UC-5.2 - Checking the leaderboard on the mobile app
+**Functional requirement:** [Mobile application req-5.](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Functional-requirements#mobile-application)
+
+**Use case description:** Checking the leaderboard on the mobile application.
+
+**The goal of the use case:** Check the leaderboard.
+
+**Primary actor:** The mobile application user (end user).
+
+**Preconditions:**
+1. The mobile app is opened
+1. When the user opens the app the first time they have done the following:
+   1. The user has inserted a username and an email address
+   1. The user has clicked a button "Alusta".
+1. The user is on the main page of the mobile application which contains a map with a sidebar.
+1. The user swipes to the right on the screen and the sidebar menu opens. [View 2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
+
+**Trigger:** The end user clicks on an "Edetabelid" button in the sidebar.
+
+**Basic flow (BF)**
+1. Trigger takes to a new page, where there is a list of the overall leaderboard. His/her user is highlighted.
+1. Swiping right of left switches between leaderboards, showing overall leaderboard and all the selected games' leaderboards.
+
+**Postcondition:** The admin sees the current leaderboard and is able to contact the users.
