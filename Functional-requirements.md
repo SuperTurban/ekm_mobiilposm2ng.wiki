@@ -7,8 +7,8 @@
 1. Administrator should be able to edit destinations. [UC-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-2--adding-a-new-destination-point)
 1. Administrator should be able to activate/deactivate games.
 1. Administrator should be able to see leaderboards.
-1. Administrator should be able to log out.
-1. Administrator should be able to send an email to a user.
+1. Administrator should be able to log out. [UC-1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-1-Add-a-new-game) [UC-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/UC-2--adding-a-new-destination-point)
+1. Administrator should be able to get the contacts of a user.
 
 ## Mobile application
 1. User shall choose a username and an email when opening the app the first time.
