@@ -30,24 +30,31 @@
    1. A button "Lisa uus mäng".
    1. A button "Tagasi esilehele".
 **Alternative flows**
+
 **Alternative flow 1 (AF-1)** "There are no points of interests to choose"
+
 1. A new webpage, create new game view (CNG view), is opened, but no the dropdown of points of interests contains no values.
 1. The user inserts a game title and description.
 1. The user clicks on "Salvesta".
 1. An error message appears saying "Please choose a valid point of interest!".
+
 **Alternative flow 2 (AF-2)** "Cancelling the game creation"
+
 1. Same as BF.
 2. Same as BF.
 3. Same as BF.
 4. The user clicks on "Tühista".
 5. The user is redirected to the main page of the web application and no new games appear to the list.
+
 **Alternative flow 3 (AF-3)** "Changing an existing game"
+
 * Trigger: Admin has clicked on "Muuda" button in the main application next to a game that needs to be edited.
 1. Trigger takes to a new webpage, edit destination point view (CND view), is opened which contains (partially) prefilled. fields as in BF-1.
 1. Admin can insert or change the existing information.
 1. Same as BF.
 1. Same as BF.
 **Alternative flow 4 (AF-4)** "Deleting an existing game"
+
 * Trigger: Admin has clicked on "Kustuta" button in the main application next to a game that needs to be deleted.
 1. The game has been removed from the list of the games.
 
