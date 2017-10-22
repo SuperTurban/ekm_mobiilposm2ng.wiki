@@ -11,11 +11,11 @@
 1. Administrator should be able to get the contacts of a user. [UC-5.1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-51---checking-the-leaderboard-on-the-webapp)
 
 ## Mobile application
-1. User shall choose a username and an email when opening the app the first time.
+1. User shall choose a username and an email when opening the app the first time. [UC-3](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-3---join-a-game)
    1. The user can't continue if username and email haven't been inserted.
-1. User should see a map which contains points of destination and should be able to navigate to them.
+1. User should see a map which contains points of destination and should be able to navigate to them. [UC-3](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-3---join-a-game)
    1. If the user has joined more than 1 game, then points of destination of all games are displayed at once on the map.
-   1. If the user has completed a task in a point of destination, then the point of interest will not be displayed on the map.
+   1. If the user has completed a task in a point of destination, then the point of interest will not be displayed on the map. [UC-4](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-4---solving-a-task-in-a-point-of-destination)
 1. When the user clicks on a point of destination, a popup appears which contains a title, photo and a short description of the place.
 1. User should be able to join at least one game. [UC-3](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-3---join-a-game)
 1. User should be able to see a real-time leaderboard for each game.
