@@ -72,5 +72,7 @@
 
 [Iteration 3](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=milestone%3A%22Iteration%203%22%20)
 
+[Iteration 4](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=milestone%3A%22Iteration%204%22%20)
+
 
 
