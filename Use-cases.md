@@ -187,23 +187,24 @@
 **Primary actor:** The mobile application user (end user).
 
 **Preconditions:**
-1. The mobile app is opened
-1. When the user opens the app the first time they have done the following:
-   1. The user has inserted a username and an email address
-   1. Has accepted terms and conditions
-   1. The user has clicked a button "Alusta".
+1. Mobile application is opened
+1. When the user opens the app the first time they have entered a username (mandatory), email address (mandatory) and clicked "Alusta". [View 1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
+1. The user is on the main page of the mobile application which contains a map. [View 2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
 1. The user has selected at least one game to play
 1. The user has reached the destination.
 
 **Trigger:** The user reaches a point of destination within the coordinates that are defined for the point of destination.
 
 **Basic flow (BF)**
-1. A pop-up window opens with information about the place (text, audio, or video)
+1. A pop-up window opens with information about the place (text, audio, or video). [View 5](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
 1. The user can press a button "Edasi", which takes to a next page, or if there is audio or video, can rewind and replay.
-1. Next page contains a question or a task. If a question, then there is a textbox or answer choices, if a task, then something has to be uploaded or checked.
-1. If the task is completed, "Edasi" button will appear which will close the pop-up window and the main map is seen. 
+1. Next page contains a question or a task. If a question, then there is a textbox or answer choices, if a task, then something has to be uploaded or checked. [View 6](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
+1. User presses "X" which closes the task window.
 
-**Postcondition:** The user gets points for the completed tasks and for compleating the destination. The destination point is marked as completed
+**Postcondition:** 
+1. The user is directed to main page which contains a map. [View 1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
+1. The user gets points for the completed tasks and for completing the destination. 
+1. The destination point is marked as completed.
 
 [Tasks](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=label%3AUC-4%20)
 
