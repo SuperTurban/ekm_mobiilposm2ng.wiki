@@ -70,7 +70,7 @@
 
 [Iteration 2](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=milestone%3A%22Iteration%202%22%20-label%3A%22Functional%20requirement%20%2F%20supertask%22%20-label%3A%22wontfix%22%20)
 
-[Iteration]((https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=milestone%3A%22Iteration%201%22%20))
+[Iteration](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=milestone%3A%22Iteration%203%22%20)
 
 
 
