@@ -242,4 +242,4 @@
 1. Trigger takes to a new page, where there is a list of the overall leaderboard. His/her user is highlighted.
 1. Swiping right of left switches between leaderboards, showing overall leaderboard and all the selected games' leaderboards.
 
-**Postcondition:** The admin sees the current leaderboard and is able to contact the users.
+**Postcondition:** The user can check the leaderboards and his/her pasition on it.
