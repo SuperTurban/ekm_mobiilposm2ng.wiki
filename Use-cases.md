@@ -147,33 +147,30 @@
 
 **Preconditions**
 1. Mobile application is opened
-1. When the user opens the app the first time they have entered a username (mandatory), email address (mandatory) and clicked "Alusta".
-1. The user is on the main page of the mobile application which contains a map.
-1. The user swipes to the right and the sidebar menu opens. [View 2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
+1. When the user opens the app the first time they have entered a username (mandatory), email address (mandatory), have accepted terms & conditions (mandatory), and clicked "Alusta". [View 1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
+1. The user is on the main page of the mobile application which contains a map. [View 2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
+1. The user swipes to the right and the sidebar menu opens.
 
 **Trigger:** User clicks on "Liitu mängudega" in the sidebar menu.
 
 **Basic flow (BF)**
-1. A page of a game is opened which contains a title, short description and a button "Mängi".
+1. A page of a game is opened which contains a title, short description and a button "Mängi". [View 3](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
 1. User clicks on "Mängi".
 
 **Alternative flows**
 
 **Alternate flow 1 (AF-1)** "There are no games to join"
 
-1. An empty list is displayed to the user which contains a message: "No games available!".
-1. No games can be selected.
-1. Same as BF
-1. Same as BF.
+1. A page which contains a message: "Ei leitud ühtegi mängu!".
 
 **Alternate flow 1 (AF-2)** "User joins 2 games"
 
 1. Same as BF.
 2. Same as BF.
-3. User swipes to the left and a new game page is opened.
+3. User swipes to the left and a new game page is opened. [View 3](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
 4. User clicks on "Mängi".
 
-**Postconditions:** The user can see the joined game's destination points. [View 1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
+**Postconditions:** The user can see the joined game's destination points. [View 2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
 
 [Tasks](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=label%3AUC-3%20)
 
@@ -188,7 +185,7 @@
 
 **Preconditions:**
 1. Mobile application is opened
-1. When the user opens the app the first time they have entered a username (mandatory), email address (mandatory) and clicked "Alusta". [View 1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
+1. When the user opens the app the first time they have entered a username (mandatory), email address (mandatory), have accepted terms & conditions (mandatory), and clicked "Alusta". [View 1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
 1. The user is on the main page of the mobile application which contains a map. [View 2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
 1. The user has selected at least one game to play
 1. The user has reached the destination.
@@ -242,17 +239,14 @@
 
 **Preconditions:**
 1. The mobile app is opened
-1. When the user opens the app the first time they have done the following:
-   1. The user has inserted a username and an email address
-   1. Has accepted terms and conditions
-   1. The user has clicked a button "Alusta".
+1. When the user opens the app the first time they have has inserted a username (mandatory), an email address (mandatory), have accepted terms & conditions (mandatory) and clicked button "Alusta". [View 1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
 1. The user is on the main page of the mobile application which contains a map with a sidebar.
 1. The user swipes to the right on the screen and the sidebar menu opens. [View 2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
 
 **Trigger:** The end user clicks on an "Edetabelid" button in the sidebar.
 
 **Basic flow (BF)**
-1. Trigger takes to a new page, where there is a list of the overall leaderboard's top 10 players usernames and score.
+1. Trigger takes to a new page, where there is a list of the overall leaderboard's top 10 players usernames and score. [View 7](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
 1. Swiping right of left switches between leaderboards, showing overall leaderboard and all the other games' leaderboards top 10 players.
 
 **Postcondition:** The user can check the leaderboards and his/her position on it.
