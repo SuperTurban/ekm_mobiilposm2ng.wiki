@@ -10,7 +10,7 @@ Access the mobile application: ...
 Features:
 * Log in (bug https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/60)
 * Log out (bug https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/62)
-* Creating destionation points (bugs https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61, https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61)
+* Creating destination points (bugs https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61, https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61)
 * Creating games (see bug https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/64)
 
 
