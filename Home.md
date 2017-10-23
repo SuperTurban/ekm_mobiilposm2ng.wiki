@@ -2,9 +2,6 @@ Welcome to the ekm_mobiilposm2ng wiki!
 
 Webapp @ https://ekmweb.herokuapp.com/
 
-
-### [Project proposal](https://courses.cs.ut.ee/MTAT.03.138/2017_fall/uploads/Main/Mobiilpositsioneerimisel.pdf)
-
 ### Project members:
 
 Tambet Uutsalu
@@ -14,6 +11,10 @@ Meeri Lembinen
 Joel Kuppart
 
 Kuldar-Daniel Kokorev
+
+
+
+### [Project proposal](https://courses.cs.ut.ee/MTAT.03.138/2017_fall/uploads/Main/Mobiilpositsioneerimisel.pdf)
 
 ### [Mobile app repo](https://github.com/kuldar-daniel/ekmApp_android)
 
