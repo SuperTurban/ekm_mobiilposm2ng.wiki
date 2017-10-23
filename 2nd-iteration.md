@@ -5,11 +5,11 @@ When new code is pushed to this repo's master branch, it gets automatically pull
 
 * **[Detailed requirements](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases)**
 
-* [UI wireframes/mockups](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)
+* **[UI wireframes/mockups](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Prototype)**
 
-* [Scope](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Project-plan#scope)
+* **[Scope](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Project-plan#scope)**
 
-* [Release notes](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Release-notes)
+* **[Release notes](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Release-notes)**
 
 
 
