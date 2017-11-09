@@ -1,7 +1,21 @@
 ###  Iteration 2
-Live environment: [https://ekmweb.herokuapp.com/](https://ekmweb.herokuapp.com/)
+**Live environment:** [https://ekmweb.herokuapp.com/](https://ekmweb.herokuapp.com/)
 email : admin@localhost
 password : testpassword
+
+**Starting webapp**
+*Install [MongoDB](https://docs.mongodb.com/manual/introduction/) 3.2 or above
+*Install [Node.js](https://nodejs.org/en/) 6.11.4 or above
+*Download latest repository from github
+*Start MongoDB server (MongoDB or mongod)
+*Install Node package manager (npm install)
+*make .env file to ekm_mobiilposm2ng direcotry and write in MongoDB server address
+    *MONGODB_URI=//localhost/test:$portnr
+    *PORT=3000
+    *NODE_ENV=dev
+*node app.js
+
+
 
 Features:
 * Log in (bug https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/60)
@@ -9,14 +23,16 @@ Features:
 * Creating destination points (bugs https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61, https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61)
 * Creating games (see bug https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/64)
 
-Bugs:
+**Bugs:**
+
 [Issues](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Abug)
 
-Access the mobile application:
+**Access to the mobile application:**
+
 https://github.com/kuldar-daniel/ekmApp_android/blob/master/app-debug.apk
 
-How to install:
-* Download apk to your device. 
+**How to install mobileapp:**
+* Download apk (link abouve) to your device. 
 * Enable "unknown sources" from Settings -> Security -> Unknown sources (if not already enabled)
 * Install the downloaded apk using file manager
 
