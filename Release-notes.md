@@ -20,7 +20,7 @@ password : testpassword
 
 
 
-Features:
+**Features:**
 * Log in (bug https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/60)
 * Log out (bug https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/62)
 * Creating destination points (bugs https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61, https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61)
@@ -39,18 +39,18 @@ https://github.com/kuldar-daniel/ekmApp_android/blob/master/app-debug.apk
 * Enable "unknown sources" from Settings -> Security -> Unknown sources (if not already enabled)
 * Install the downloaded apk using file manager
 
-Features:
+**Features:**
 * Register using username and email
 * Input validation on registering
 * View base map and able to navigate on it using fingers
 * See list of available games to play
 * Remove user account and return to registering in Settings menu
 
-Known bugs:
+**Known bugs:**
 * Nothing happens on "Play >". Server side not implemented yet.
 * On first load of "Games" menu, network throws exception which is displayed. Have to go back to main activity and then back to "Games" menu to get list of games. Probably backend server problem.
 * When you close the app too quickly after new activity starts you might encounter a fatal application crash. Something to do with inflating fragments.
 
-Other notes:
+**Other notes:**
 * When map is opened, you can get to navigation drawer by swiping from the left to right. No visible button to access navigation drawer is implemented at this moment.
 * UI is not final app design rather "proof of functional requirement" at this stage
