@@ -10,6 +10,13 @@ Use-case covered 1:
 [tests](https://github.com/SuperTurban/ekm_mobiilposm2ng/tree/master/client/test/e2e/specs)  
 ![tests](https://user-images.githubusercontent.com/9013402/32704946-862ad8c2-c816-11e7-8f84-9a1568608215.PNG)
 
+## Release notes
+Webapp:  
+https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/69  
+https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/65  
+https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/64  
+https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61  
+
 
 
 
