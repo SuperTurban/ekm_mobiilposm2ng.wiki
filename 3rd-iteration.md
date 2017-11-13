@@ -1,3 +1,5 @@
+[Requirements](https://courses.cs.ut.ee/2017/tvp/fall/Main/Third-iteration)
+
 ## CI
 Using codeship.com continous integration environment.
 When code gets pushed into this repository's master branch, codeship runs the tests specified and builds the project, if tests and build is successful it gets deployed on heroku.
@@ -24,4 +26,3 @@ Bugs fixed:
 ## Scope
 [4th iteration](https://github.com/SuperTurban/ekm_mobiilposm2ng/milestone/3)
 
-[Requirements](https://courses.cs.ut.ee/2017/tvp/fall/Main/Third-iteration)
