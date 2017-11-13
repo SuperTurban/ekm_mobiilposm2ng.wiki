@@ -14,6 +14,7 @@ Use-case covered 1:
 
 ## Release notes
 [General release notes](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Release-notes)
+
 Webapp:  
 [Picking coordinates from map](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/69) 
 
