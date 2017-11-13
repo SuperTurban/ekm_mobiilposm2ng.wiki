@@ -32,7 +32,7 @@ password : testpassword
 https://github.com/kuldar-daniel/ekmApp_android/blob/master/app-debug.apk
 
 **How to install mobileapp:**
-* Download apk (link abouve) to your device. 
+* Download apk (link above) to your device. 
 * Enable "unknown sources" from Settings -> Security -> Unknown sources (if not already enabled)
 * Install the downloaded apk using file manager
 
