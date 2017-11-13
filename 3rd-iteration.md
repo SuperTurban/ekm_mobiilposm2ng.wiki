@@ -21,6 +21,7 @@ Bugs fixed:
 [Log out bug](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/67) 
 [Destination point editing bug](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61) 
 
-
+## Scope
+https://github.com/SuperTurban/ekm_mobiilposm2ng/milestone/3
 
 [Requirements](https://courses.cs.ut.ee/2017/tvp/fall/Main/Third-iteration)
