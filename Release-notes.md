@@ -19,9 +19,22 @@ password : testpassword
 * `node app.js`
 
 **Features:**
+* [Finished tasks](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=is%3Aclosed%20milestone%3A%22Iteration%203%22%20label%3A%22WebApp%22)
 * Login/out
 * Creating destination points
+   * Validation for title
+   * Validation for short description
+   * Can add a story about the destination
+   * Choose coordinates from map
+   * Add audio or a picture to a destination point [not finished, taks for that](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/63)
+   * Add question about the point for extra credit
+   * Add answer to the question (probably multiple choice)
+
 * Creating games
+   * Validation for adding a title
+   * Description of the game
+   * Define as active/non-active (either shows in mobapp or not)
+   * Add destination points
 
 **Bugs:**
 
@@ -37,7 +50,6 @@ https://github.com/kuldar-daniel/ekmApp_android/blob/master/app-debug.apk
 * Install the downloaded apk using file manager
 
 **Features:**
-* [Finished tasks](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?q=is%3Aclosed+milestone%3A%22Iteration+3%22)
 * Register using username and email
 * Input validation on registering
 * View base map and able to navigate on it using fingers
