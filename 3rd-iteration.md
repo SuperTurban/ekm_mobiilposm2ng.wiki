@@ -15,12 +15,16 @@ Use-case covered 1:
 ## Release notes
 Webapp:  
 [Picking coordinates from map](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/69) 
+
 [Active switch for games](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/65) 
+
 [Validation for game creation UI](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/64) 
+
 [Validation for destination creation](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61) 
 
 Bugs fixed: 
 [Log out bug](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/67) 
+
 [Destination point editing bug](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61) 
 
 ## Scope
