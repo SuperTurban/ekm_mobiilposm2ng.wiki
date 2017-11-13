@@ -6,8 +6,8 @@ When code gets pushed into this repository's master branch, codeship runs the te
 
 ## Automated tests
 Use-case covered 1:
-[Creating a new game](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-1---add-a-new-game)
-[tests](https://github.com/SuperTurban/ekm_mobiilposm2ng/tree/master/client/test/e2e/specs)
+[Creating a new game](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-1---add-a-new-game)  
+[tests](https://github.com/SuperTurban/ekm_mobiilposm2ng/tree/master/client/test/e2e/specs)  
 ![tests](https://user-images.githubusercontent.com/9013402/32704946-862ad8c2-c816-11e7-8f84-9a1568608215.PNG)
 
 
