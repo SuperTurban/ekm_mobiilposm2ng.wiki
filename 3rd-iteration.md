@@ -13,6 +13,7 @@ Use-case covered 1:
 ![tests](https://user-images.githubusercontent.com/9013402/32704946-862ad8c2-c816-11e7-8f84-9a1568608215.PNG)
 
 ## Release notes
+[General release notes](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Release-notes)
 Webapp:  
 [Picking coordinates from map](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/69) 
 
@@ -22,10 +23,12 @@ Webapp:
 
 [Validation for destination creation](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61) 
 
-Bugs fixed: 
+Bugs fixed:
+ 
 [Log out bug](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/67) 
 
-[Destination point editing bug](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61) 
+[Destination point editing bug](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61)
+
 
 ## Scope
 [4th iteration](https://github.com/SuperTurban/ekm_mobiilposm2ng/milestone/3)
