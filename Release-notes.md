@@ -64,7 +64,7 @@ https://github.com/kuldar-daniel/ekmApp_android/blob/master/app-debug.apk
 **Other notes:**
 * When map is opened, you can get to navigation drawer by swiping from the left to right. No visible button to access navigation drawer is implemented at this moment.
 * UI is not final app design rather "proof of functional requirement" at this stage
-* UI tests with Selenium (for web application):
+* UI tests with Selenium (for web application use cases 1 and 2):
     * File, which contains Selenium tests, is located by /Selenium_tests/tests.js
     * Go to the location of the tests and run the tests in console with the following command: mocha tests.js
 
