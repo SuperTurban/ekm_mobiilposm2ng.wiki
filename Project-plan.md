@@ -25,9 +25,9 @@
 ## Planned talks/meetups with the client
 * 24.09.2017 Skype talk [protocol](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/EKM_koosolek1.doc)
 * 27.09.2017 meetup [protocol](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/EKM_koosolek2.doc)
-* 16.10.2017 meetup [protocol](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/EKM_koosolek2
-3.odt)
-* meetup after the completion of 2nd iteration
+* 16.10.2017 meetup [protocol](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/EKM_koosolek3.odt)
+* 15.11.2017 meetup [protocol](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/EKM_koosolek4.odt)
+* meetup to show mobile app
 
 ## Work processes
 **How and using what materials the customer is going to understand what you are going to build?**
