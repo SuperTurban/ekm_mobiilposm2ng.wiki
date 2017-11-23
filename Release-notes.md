@@ -11,7 +11,7 @@ password : testpassword
 * Install [Node.js](https://nodejs.org/en/) 6.11.4 or above
 * Download latest repository from github
 * Start MongoDB server (`MongoDB` or `mongod`)
-* Install Node package manager (`npm install`)
+* Install dependencies (`npm install`)
 * make .env file to ekm_mobiilposm2ng direcotry and write in MongoDB server address
     * `MONGODB_URI=//localhost/test:$portnr`
     * `PORT=3000`
