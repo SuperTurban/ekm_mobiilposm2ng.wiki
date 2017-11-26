@@ -1,9 +1,11 @@
 Team to review: [Kaitseväe Ühendatud Õppeasutuse esmaabi õppe veebikeskkond](https://bitbucket.org/tarkvaraprojektmilmed/tpmilmed/)
 ###  Installation test
 * Could not find instructions on how to set up the application in localhost.
+* Cloning the repository, installing needed programs and running it, the webpages was up and running and had similar functionalities as the live version but a lot of errors concerning MySQL and some functionalities
+* Proposing adding some step-by-step instructions for installation and running.
 ### Acceptance test
 Bugs:
-* You can't add a question to a newly created test. I get an error saying that the newly created test already has 4 questions. But when I go to the adding answers page and choose my newly created test as test, then the questions dropdown is empty. On the second try it was possible to add a question but then it was impossible to add any further questions (error message says that there are already 4 questions). Seems, that it is possible to add only 4 questions for all tests together.
+* Admin: You can't add a question to a newly created test. I get an error saying that the newly created test already has 4 questions. But when I go to the adding answers page and choose my newly created test as test, then the questions dropdown is empty. On the second try it was possible to add a question but then it was impossible to add any further questions (error message says that there are already 4 questions). Seems, that it is possible to add only 4 questions for all tests together.
 * When you go to delete questions page and delete while the questions dropdown is empty, I am referred to a blank page which contains a mysqli error: http://enekordl.hol.es/do_delete_question.php?option=Peer+rev+test
 *
 ### Code review
