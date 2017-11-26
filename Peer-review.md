@@ -1,5 +1,6 @@
 Team to review: [Kaitseväe Ühendatud Õppeasutuse esmaabi õppe veebikeskkond](https://bitbucket.org/tarkvaraprojektmilmed/tpmilmed/)
 ###  Installation test
+* Ei leidnud mitte kuskilt tutoriali, kuidas rakendus enda arvutis st localhostis püsti panna.
 ### Acceptance test
 Bugid:
 * Kui lisada täiesti uus test, siis ei saa sellele küsimusi lisada. Saan errori, et küsimused on juba lisatud. Kuigi kui ma lähen vastuse lisamise lehele ja valin sealt minu lisatud testi, siis küsimuste dropdown on tühi.
