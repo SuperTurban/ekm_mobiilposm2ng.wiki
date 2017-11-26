@@ -1,6 +1,6 @@
 Team to review: [Kaitseväe Ühendatud Õppeasutuse esmaabi õppe veebikeskkond](https://bitbucket.org/tarkvaraprojektmilmed/tpmilmed/)
 ###  Installation test
-* Ei leidnud mitte kuskilt tutoriali, kuidas rakendus enda arvutis st localhostis püsti panna.
+* Could not find instructions on how to set up the application in localhost.
 ### Acceptance test
 Bugs:
 * You can't add a question to a newly created test. I get an error saying that the newly created test already has 4 questions. But when I go to the adding answers page and choose my newly created test as test, then the questions dropdown is empty.
