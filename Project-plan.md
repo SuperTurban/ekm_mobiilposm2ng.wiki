@@ -28,6 +28,7 @@
 * 16.10.2017 meetup [protocol](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/EKM_koosolek3.odt)
 * 15.11.2017 Skype talk [protocol](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/EKM_koosolek4.odt)
 * 23.11.2017 meetup for mobileapp demo [protocol](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/EKM_koosolek5.odt)
+* 7.12 or 8.12.2017 Next potential meetup
 
 ## Work processes
 **How and using what materials the customer is going to understand what you are going to build?**
