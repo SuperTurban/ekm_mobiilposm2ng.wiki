@@ -7,7 +7,7 @@ Team to review: [Kaitseväe Ühendatud Õppeasutuse esmaabi õppe veebikeskkond]
    * Andmebaasiga ühenduse loomine + muutujate väärtustamine ( ... $servername = "mysql.hostinger.es"; $username = "u898386095_root" ... ;) PHPs kordub ka mitmes failis. Kui ühel hetkel peaks ühenduse seadetes midagi muutuma, kas siis peaks eraldi hakkama igas failis ühenduse seadeid muutma? test_connection.php failis luuakse mingine ühendus, aga 
 * Soovitaks kasutada prepared statement'e SQL päringute tegemisel. See aitab ära hoida võimalikke sql injectioneid + teeb koodi loetavamaks. Selle kohta saab infot nt siit: http://php.net/manual/en/mysqli.quickstart.prepared-statements.php
 
-* Pealehel oleva teksti "Some text about how the system works, EG..." võiks importida tekstifailist, seda peaks PHPa lihtsasti tehtav olema. Kui tekst nt väga pikaks läheb/vaja muuta, siis on mugavam jälgida.
+* Pealehel oleva teksti "Some text about how the system works, EG..." võiks importida tekstifailist, see peaks PHP'ga lihtsasti tehtav olema. Teksti on siis lihtsam muuta ja jälgida, kuna praegunegi avalehe tekst on juba üpris mahukas.
 
 * Kas failis questions.php (või questions2.php, emba kumba te kasutate) poleks parem, kui "if(isset($_SESSION['myquestion'])" kontrollitakse ainult ühe korra ja selle if'i sees panna "$_SESSION['myquestion']" tulemus muutujasse ja kuidagi selle järgi luua HTML? Hetkel tehakse täpselt sama asja 4 korda, lihtsalt erineva muutujaga. Samas failis tehakse 4 korda täpselt sama asja ka SQL päringute poolel. 
 
