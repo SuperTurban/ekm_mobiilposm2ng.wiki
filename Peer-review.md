@@ -7,3 +7,5 @@ Team to review: [Kaitseväe Ühendatud Õppeasutuse esmaabi õppe veebikeskkond]
    * Andmebaasiga ühenduse loomine + muutujate väärtustamine ( ... $servername = "mysql.hostinger.es"; $username = "u898386095_root" ... ;) PHPs kordub ka mitmes failis. Kui ühel hetkel peaks ühenduse seadetes midagi muutuma, kas siis peaks eraldi hakkama igas failis ühenduse seadeid muutma? Nt teha nii, et ühendus luuakse ühes failis ja see include'itakse failidesse, kus seda kasutatakse.
 
 * Soovitaks kasutada prepared statement'e SQL päringute tegemisel. See aitab ära hoida võimalikke sql injectioneid. Selle kohta saab infot nt siit: http://php.net/manual/en/mysqli.quickstart.prepared-statements.php
+
+* Pealehel oleva teksti "Some text about how the system works, EG..." võiks importida tekstifailist, seda peaks PHPa lihtsasti tehtav olema. Kui tekst nt väga pikaks läheb/vaja muuta, siis on mugavam jälgida.
