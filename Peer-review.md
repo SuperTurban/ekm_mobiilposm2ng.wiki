@@ -13,8 +13,10 @@ Bugs:
 
 * It's usually advised to use prepared statements when performing DB queries. The aim is to avoid potential SQL injections and makes code more readable (sql query and inserted data are easy to distinguish). More help: http://php.net/manual/en/mysqli.quickstart.prepared-statements.php
 
-* Pealehel oleva teksti "Some text about how the system works, EG..." võiks importida tekstifailist, see peaks PHP'ga lihtsasti tehtav olema. Teksti on siis lihtsam muuta ja jälgida, kuna praegunegi avalehe tekst on juba üpris mahukas.
+* Maybe it's better if you put the text on the main page (Atm goes like "Some text about how the system works, EG...") into a text file and import it from there? That way it's easier to change and follow when the text gets more longer.
 
-* Kas failis questions.php (või questions2.php, emba kumba te kasutate) poleks parem, kui "if(isset($_SESSION['myquestion'])" kontrollitakse ainult ühe korra ja selle if'i sees panna "$_SESSION['myquestion']" tulemus muutujasse ja kuidagi selle järgi luua HTML? Hetkel tehakse täpselt sama asja 4 korda, lihtsalt erineva muutujaga. Samas failis tehakse 4 korda täpselt sama asja ka SQL päringute poolel. 
+* In the file questions.php (or questions2.php?), there's a lot of repeating code. The same code is executed for each question. Maybe you could put the question number from the session into a variable and using that variable, you could perhaps do the same thing more effectively.
 
-* Kood on failides hästi struktureeritud ja loetav. Veidike raske on aru saada, milleks on mõningaid faile 2 tükki. Näiteks miks on insert.php ja insert_test.php? Kui üks on ainult debugimiseks, siis kas see ei võiks eraldi kaustas olla koos teiste _test.php failidega?
+* The code in the files is mostly well structured and readable.
+
+* The naming of the files is a little confusing. For example, what's the purpose of insert.php and insert_test.php? If one of them is for testing/debuging, then perhaps it should be in a seperate folder?
