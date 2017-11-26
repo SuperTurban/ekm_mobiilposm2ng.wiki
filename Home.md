@@ -24,6 +24,8 @@ Kuldar-Daniel Kokorev
 
 ### [3rd iteration](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/3rd-iteration) 
 
+### [Peer review](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Peer-review)
+
 ### [4th iteration](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/4th-iteration) 
 
 
