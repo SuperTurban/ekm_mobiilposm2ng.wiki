@@ -3,6 +3,8 @@ Team to review: [Kaitseväe Ühendatud Õppeasutuse esmaabi õppe veebikeskkond]
 ### Acceptance test
 Bugid:
 * Kui lisada täiesti uus test, siis ei saa sellele küsimusi lisada. Saan errori, et küsimused on juba lisatud. Kuigi kui ma lähen vastuse lisamise lehele ja valin sealt minu lisatud testi, siis küsimuste dropdown on tühi.
+* Kui minna küsimuste kustutamise lehele, siis valida test ja küsimuse dropdown on tühi, ning peale seda klikkida "Kustuta", siis viiakse sellisele lehele: http://enekordl.hol.es/do_delete_question.php?option=Peer+rev+test
+*
 ### Code review
 * Kas korduvaid koodi osasid ei saaks vähendada? 
    * Nav tag'ide vahele jääv HTML kood kordub näiteks failides: pealeht.php, questions.php, insert.php jne. Äkki saaks kuidagi nii, et see nav tag'ide vahele jääv osa on ainult ühes failis (nt pealeht.php failis?) ja ülejäänud failides on ainult see HTML, mis on omane ainult sellele failile.
