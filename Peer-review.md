@@ -11,4 +11,4 @@ Team to review: [Kaitseväe Ühendatud Õppeasutuse esmaabi õppe veebikeskkond]
 
 * Kas failis questions.php (või questions2.php, emba kumba te kasutate) poleks parem, kui "if(isset($_SESSION['myquestion'])" kontrollitakse ainult ühe korra ja selle if'i sees panna "$_SESSION['myquestion']" tulemus muutujasse ja kuidagi selle järgi luua HTML? Hetkel tehakse täpselt sama asja 4 korda, lihtsalt erineva muutujaga. Samas failis tehakse 4 korda täpselt sama asja ka SQL päringute poolel. 
 
-* Üldiselt on kood failides hästi struktureeritud ja loetav. Veidike raske on aru saada, milleks on mõningaid faile 2 tükki. Näiteks miks on insert.php ja insert_test.php? Kui üks on ainult debugimiseks, siis kas see ei võiks eraldi kaustas olla?
+* Üldiselt on kood failides hästi struktureeritud ja loetav. Veidike raske on aru saada, milleks on mõningaid faile 2 tükki. Näiteks miks on insert.php ja insert_test.php? Kui üks on ainult debugimiseks, siis kas see ei võiks eraldi kaustas olla koos teiste _test.php failidega?
