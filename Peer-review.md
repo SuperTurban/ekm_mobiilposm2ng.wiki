@@ -2,9 +2,9 @@ Team to review: [Kaitseväe Ühendatud Õppeasutuse esmaabi õppe veebikeskkond]
 ###  Installation test
 * Ei leidnud mitte kuskilt tutoriali, kuidas rakendus enda arvutis st localhostis püsti panna.
 ### Acceptance test
-Bugid:
-* Kui lisada täiesti uus test, siis ei saa sellele küsimusi lisada. Saan errori, et küsimused on juba lisatud. Kuigi kui ma lähen vastuse lisamise lehele ja valin sealt minu lisatud testi, siis küsimuste dropdown on tühi.
-* Kui minna küsimuste kustutamise lehele, siis valida test ja küsimuse dropdown on tühi, ning peale seda klikkida "Kustuta", siis viiakse sellisele tühjale lehele, kus on mysqli error: http://enekordl.hol.es/do_delete_question.php?option=Peer+rev+test
+Bugs:
+* You can't add a question to a newly created test. I get an error saying that the newly created test already has 4 questions. But when I go to the adding answers page and choose my newly created test as test, then the questions dropdown is empty.
+* When you go to delete questions page and delete while the questions dropdown is empty, I am referred to a blank page which contains a mysqli error: http://enekordl.hol.es/do_delete_question.php?option=Peer+rev+test
 *
 ### Code review
 * Kas korduvaid koodi osasid ei saaks vähendada? 
