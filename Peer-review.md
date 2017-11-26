@@ -7,10 +7,11 @@ Bugs:
 * When you go to delete questions page and delete while the questions dropdown is empty, I am referred to a blank page which contains a mysqli error: http://enekordl.hol.es/do_delete_question.php?option=Peer+rev+test
 *
 ### Code review
-* Kas korduvaid koodi osasid ei saaks vähendada? 
-   * Nav tag'ide vahele jääv HTML kood kordub näiteks failides: pealeht.php, questions.php, insert.php jne. Äkki saaks kuidagi nii, et see nav tag'ide vahele jääv osa on ainult ühes failis (nt pealeht.php failis?) ja ülejäänud failides on ainult see HTML, mis on omane ainult sellele failile.
-   * Andmebaasiga ühenduse loomine + muutujate väärtustamine ( ... $servername = "mysql.hostinger.es"; $username = "u898386095_root" ... ;) PHPs kordub ka mitmes failis. Kui ühel hetkel peaks ühenduse seadetes midagi muutuma, kas siis peaks eraldi hakkama igas failis ühenduse seadeid muutma? test_connection.php failis luuakse mingine ühendus, aga 
-* Soovitaks kasutada prepared statement'e SQL päringute tegemisel. See aitab ära hoida võimalikke sql injectioneid + teeb koodi loetavamaks. Selle kohta saab infot nt siit: http://php.net/manual/en/mysqli.quickstart.prepared-statements.php
+* There's a lot of duplicate code in different files, for example:
+   * The HTML code which creates the navigation ("nav" tags), is in almost every file which contains HTML. Maybe you could just keep that part of HTML in one file with head and footer tags as well? The files, for example questions.php, should only contain that part of HTML which creates the questions.
+   * Connection with the DB + DB settings ( ... $servername = "mysql.hostinger.es"; $username = "u898386095_root" ... ;) could also be put into one file and then include the connection into files which perform SQL queries. Right now, the DB settings are defined in each file seperately which gets tricky when the DB settings change.
+
+* It's usually advised to use prepared statements when performing DB queries. The aim is to avoid potential SQL injections and makes code more readable (sql query and inserted data are easy to distinguish). More help: http://php.net/manual/en/mysqli.quickstart.prepared-statements.php
 
 * Pealehel oleva teksti "Some text about how the system works, EG..." võiks importida tekstifailist, see peaks PHP'ga lihtsasti tehtav olema. Teksti on siis lihtsam muuta ja jälgida, kuna praegunegi avalehe tekst on juba üpris mahukas.
 
