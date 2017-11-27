@@ -4,7 +4,7 @@ Team to review: [Kaitseväe Ühendatud Õppeasutuse esmaabi õppe veebikeskkond]
 * Cloning the repository, installing needed dependencies and running it, the webpages was up and running and had a similar appearance as the live version but a lot of errors concerning MySQL and all functionalities as cant go further from the main page. Only logging in is possible as this does not communicate with the database and there is no authentication.
 * Proposing adding some step-by-step instructions for installation and running and special attention to how to get MySQL working
 ### Acceptance test
-*4.1 Must able the users to log in to the application with ID card. In reality, there's is only an ID card button but no authentication what so ever. Cant find in from the code either.
+* 4.1 Must able the users to log in to the application with ID card. In reality, there's is only an ID card button but no authentication what so ever. Cant find in from the code either.
 * Logging in authentication for admin and user are non-existent at the moment.
 * After logging in, both user and admin side, clicking to the upper left corner to the websites name, takes back to login page instead of home view of that user. Log out button has the same functionality.
 * Admin: You can't add a question to a newly created test. An error is prompted saying that the newly created test already has 4 questions. No questions are added to the newly created test (going to the adding answers page and choosing newly created test as the test, then the questions dropdown is empty and "see tests" does not show any questions either). Deleting some questions from the first test allows to add new questions to other tests: seems that it is possible to add only 4 questions for all tests together.
