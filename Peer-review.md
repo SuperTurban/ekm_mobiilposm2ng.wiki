@@ -10,12 +10,12 @@ Team to review: [Kaitseväe Ühendatud Õppeasutuse esmaabi õppe veebikeskkond]
 * Admin: You can't add a question to a newly created test. An error is prompted saying that the newly created test already has 4 questions. No questions are added to the newly created test (going to the adding answers page and choosing newly created test as the test, then the questions dropdown is empty and "see tests" does not show any questions either). Deleting some questions from the first test allows to add new questions to other tests: seems that it is possible to add only 4 questions for all tests together.
 * Admin: When you go to delete questions page and delete while the questions dropdown is empty, I am referred to a blank page which contains a mysql error: http://enekordl.hol.es/do_delete_question.php?option=Peer+rev+test
 * Admin: Clicking "Insert content" takes you to new view but then "see test" button disappears. So after submitting new tests and questions, you can't go and check in any other way (not even going back to home page) than pressing back button many times or going to other tab before.
-* User: Can take tests only in order (from firstly added test to lastly). After just clicking on the test and then going back, gives access to next one but only next one. User can't choose which test to start (only one option) but can manipulate it just by clicking on it.
+* User: Can take tests only in order (from firstly added test to lastly). After just clicking on the test and then going back, gives access to next one but only next one. User can't choose which test to start (only one option) but can manipulate it just by clicking on it. So use case 1.4 Must be able to retake tests does not work properly yet.
 * User: Every test shows the same questions that were added to the first test (see the third point in here, questions seem global for all tests).
 ### Code review
 * There's a lot of duplicate code in different files, for example:
-   * The HTML code which creates the navigation ("nav" tags), is in almost every file which contains HTML. Maybe you could just keep that part of HTML in one file with head and footer tags as well? The files, for example questions.php, should only contain that part of HTML which creates the questions.
-   * Connection with the DB + DB settings ( ... $servername = "mysql.hostinger.es"; $username = "u898386095_root" ... ;) could also be put into one file and then include the connection into files which perform SQL queries. Right now, the DB settings are defined in each file seperately which gets tricky when the DB settings change.
+   * The HTML code which creates the navigation ("nav" tags), is in almost every file which contains HTML. Maybe you could just keep that part of HTML in one file with head and footer tags as well? The files, for example, questions.php, should only contain that part of HTML which creates the questions.
+   * Connection with the DB + DB settings ( ... $servername = "mysql.hostinger.es"; $username = "u898386095_root" ... ;) could also be put into one file and then include the connection into files which perform SQL queries. Right now, the DB settings are defined in each file separately which gets tricky when the DB settings change.
 
 * It's usually advised to use prepared statements when performing DB queries. The aim is to avoid potential SQL injections and makes the code more readable (sql query and inserted data are easy to distinguish). More help: http://php.net/manual/en/mysqli.quickstart.prepared-statements.php
 
@@ -25,4 +25,4 @@ Team to review: [Kaitseväe Ühendatud Õppeasutuse esmaabi õppe veebikeskkond]
 
 * The code in the files is mostly well structured and readable.
 
-* The naming of the files is a little confusing. For example, what's the purpose of insert.php and insert_test.php? If one of them is for testing/debuging, then perhaps it should be in a seperate folder?
+* The naming of the files is a little confusing. For example, what's the purpose of insert.php and insert_test.php? If one of them is for testing/debugging, then perhaps it should be in a separate folder?
