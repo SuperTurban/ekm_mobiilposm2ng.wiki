@@ -25,7 +25,9 @@ https://github.com/kuldar-daniel/ekmApp_android
 * Download apk (from github [find .apk](https://github.com/kuldar-daniel/ekmApp_android)) to your device. 
 * On phone enable "unknown sources" from Settings -> Security -> Unknown sources (if not already enabled)
 * Install the downloaded apk using file manager
+
 **or**
+
 * Download and install [Android studio](https://developer.android.com/studio/index.html)
 * Download or clone [github repository](https://github.com/kuldar-daniel/ekmApp_android)
 * Open project in Android studio
