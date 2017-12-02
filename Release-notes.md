@@ -11,7 +11,7 @@ password : testpassword
 * Download latest repository from this [github](https://github.com/SuperTurban/ekm_mobiilposm2ng) 
 * Start MongoDB server (`MongoDB` or `mongod`)
 * make .env file to ekm_mobiilposm2ng direcotry and write in following lines
-    * `MONGODB_URI=//localhost/test:$portnr`
+    * `MONGODB_URI=localhost/test:$portnr`
     * `PORT=3000`
     * `NODE_ENV=dev`
 * Install dependencies (`npm install`)
