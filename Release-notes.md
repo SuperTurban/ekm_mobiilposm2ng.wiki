@@ -34,7 +34,7 @@ https://github.com/kuldar-daniel/ekmApp_android
 * Compile it on your phone or virtual phone created in Android studio
 * Open app "ekmApp"
 
-##" Iteration 4
+### Iteration 4
 
 [Finished issues](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=milestone%3A%22Iteration+4%22+is%3Aclosed)
 
