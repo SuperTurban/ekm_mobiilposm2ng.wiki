@@ -71,8 +71,8 @@ Known [bugs](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C
 [Finished issues](https://github.com/SuperTurban/ekm_mobiilposm2ng/milestone/1?closed=1)
 
 **Features of mobileapp:**
-* Register using username and email
-* Input validation on registering
+* [Register using username and email](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/71)
+* [Input validation on registering](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/25)
 * View base map and able to navigate on it using fingers
 * See list of available games to play
 * Remove user account and return to registering in Settings menu
