@@ -59,9 +59,7 @@ Bugs fixed:
    * Define as active/non-active (either shows in mobapp or not)
    * Add destination points
 
-**Bugs:**
-
-[Issues](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Abug)
+[Known bugs:](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3Abug+milestone%3A%22Iteration+4%22+)
 
 ### Iteration 2
 [Finished issues](https://github.com/SuperTurban/ekm_mobiilposm2ng/milestone/1?closed=1)
@@ -81,7 +79,7 @@ Bugs fixed:
 
 **Bugs:**
 
-[Issues](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3Abug+milestone%3A%22Iteration+3%22)
+[Issues](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=milestone%3A%22Iteration+3%22+label%3Abug+on+3%22)
 
 **Known bugs:**
 * Nothing happens on "Play >". Server side not implemented yet.
