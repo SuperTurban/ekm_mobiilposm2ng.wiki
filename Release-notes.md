@@ -83,11 +83,8 @@ Known [bugs](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C
 * Creating destination points ([bugs](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61))
 * Creating games (see [bug](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/64))
 
-**Bugs:**
-
-[Issues](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=milestone%3A%22Iteration+3%22+label%3Abug+on+3%22)
-
 **Known bugs:**
+[Issues](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=milestone%3A%22Iteration+3%22+label%3Abug+on+3%22)
 * Nothing happens on "Play >". Server side not implemented yet.
 * On first load of "Games" menu, network throws exception which is displayed. Have to go back to main activity and then back to "Games" menu to get list of games. Probably backend server problem.
 * When you close the app too quickly after new activity starts you might encounter a fatal application crash. Something to do with inflating fragments.
