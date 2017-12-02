@@ -78,10 +78,10 @@ Known [bugs](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C
 * Remove user account and return to registering in Settings menu
 
 **Features of webapp:**
-* Log in (bug https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/60)
-* Log out (bug https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/62)
-* Creating destination points (bugs https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61, https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61)
-* Creating games (see bug https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/64)
+* Log in ([bug](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/60))
+* Log out ([bug](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/62))
+* Creating destination points ([bugs](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61))
+* Creating games (see [bug](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/64))
 
 **Bugs:**
 
