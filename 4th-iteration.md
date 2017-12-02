@@ -10,4 +10,4 @@
 
 * Non-functional requirements verification
 
-* Response to the peer-review
+* [Response to the peer-review](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Peer-review-response)
