@@ -36,6 +36,8 @@ https://github.com/kuldar-daniel/ekmApp_android
 
 ### Iteration 3
 
+[Finished issues](https://github.com/SuperTurban/ekm_mobiilposm2ng/milestone/2?closed=1)
+
 Webapp:  
 [Picking coordinates from map](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/69) 
 
