@@ -75,7 +75,7 @@ Known [bugs](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C
 * [Input validation on registering](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/25)
 * View base map and able to navigate on it using fingers
 * [See list of available games to play](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/73)
-* Remove user account and return to registering in Settings menu
+* [Remove user account and return to registering in Settings menu](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/116)
 
 **Features of webapp:**
 * Log in ([bug](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/60))
