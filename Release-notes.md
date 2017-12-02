@@ -8,7 +8,7 @@ password : testpassword
 **Starting webapp:**
 * Install [MongoDB](https://docs.mongodb.com/manual/introduction/) 3.2 or above
 * Install [Node.js](https://nodejs.org/en/) 6.11.4 or above
-* Download latest repository from github
+* Download latest repository from this [github](https://github.com/SuperTurban/ekm_mobiilposm2ng) 
 * Start MongoDB server (`MongoDB` or `mongod`)
 * make .env file to ekm_mobiilposm2ng direcotry and write in following lines
     * `MONGODB_URI=//localhost/test:$portnr`
