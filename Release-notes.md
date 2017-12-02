@@ -32,7 +32,7 @@ https://github.com/kuldar-daniel/ekmApp_android
 * Compile it on your phone or virtual phone created in Android studio
 * Open app "ekmApp"
 
-#Iteration 3
+# Iteration 3
 
 Webapp:  
 [Picking coordinates from map](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/69) 
@@ -70,7 +70,8 @@ Bugs fixed:
 
 [Issues](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Abug)
 
-#Iteration 2
+# Iteration 2
+
 **Features of mobileapp:**
 * Register using username and email
 * Input validation on registering
