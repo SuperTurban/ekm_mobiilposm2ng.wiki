@@ -42,7 +42,7 @@ password : testpassword
 
 **Access to the mobile application:**
 
-https://github.com/kuldar-daniel/ekmApp_android/blob/master/app-debug.apk
+https://github.com/kuldar-daniel/ekmApp_android
 
 **How to install mobileapp:**
 * Download apk (link above) to your device. 
