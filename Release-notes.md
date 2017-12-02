@@ -52,6 +52,7 @@ Bugs fixed:
 [Log out bug](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/67) 
 
 [Destination point editing bug](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61)
+
 **Features:**
 * [Finished tasks](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=is%3Aclosed%20milestone%3A%22Iteration%203%22%20label%3A%22WebApp%22)
 * Login/out
@@ -75,6 +76,7 @@ Bugs fixed:
 [Issues](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Abug)
 
 ### Iteration 2
+[Finished issues](https://github.com/SuperTurban/ekm_mobiilposm2ng/milestone/1?closed=1)
 
 **Features of mobileapp:**
 * Register using username and email
