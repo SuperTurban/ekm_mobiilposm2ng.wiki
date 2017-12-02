@@ -33,6 +33,21 @@ https://github.com/kuldar-daniel/ekmApp_android
 * Open app "ekmApp"
 
 #Iteration 3
+
+Webapp:  
+[Picking coordinates from map](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/69) 
+
+[Active switch for games](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/65) 
+
+[Validation for game creation UI](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/64) 
+
+[Validation for destination creation](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61) 
+
+Bugs fixed:
+ 
+[Log out bug](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/67) 
+
+[Destination point editing bug](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61)
 **Features:**
 * [Finished tasks](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=is%3Aclosed%20milestone%3A%22Iteration%203%22%20label%3A%22WebApp%22)
 * Login/out
