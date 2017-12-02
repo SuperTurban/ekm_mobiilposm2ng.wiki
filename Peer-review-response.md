@@ -6,4 +6,4 @@
 * Reviewing team did not test mobile app
 
 **Acceptance test:**
-* The audio and video can be added to the destination point
+* The audio can be added to the destination point
