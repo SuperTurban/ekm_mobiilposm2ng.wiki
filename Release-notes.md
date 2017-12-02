@@ -16,6 +16,7 @@ password : testpassword
     * `NODE_ENV=dev`
 * Install dependencies (`npm install`)
 * `node app.js`
+* `cd client` and `npm run dev`
 
 **Access to the mobile application:**
 
