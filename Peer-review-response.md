@@ -1,4 +1,4 @@
-**Code review:*
+**Code review:**
 * Deleted empty files and reorganised the code
 
 **Installation test:**
