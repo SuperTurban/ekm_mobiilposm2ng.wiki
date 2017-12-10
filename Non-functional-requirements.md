@@ -12,7 +12,11 @@
 #Testing the requirements
 ## Web application
 2.1 Tested with Google Chrome 50.0.2661.75 and works well
+![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/Chrome50.PNG)
 2.2 Tested with Google Chrome 48.0.2564.97 and works well
+![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/chrome48.PNG)
 2.3 Tested with Google Chrome 63.0.3239.84 and works well
+![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/chrome63.PNG)
 3.1 Tested with resolution 1280x768 and works well
+![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/res1280x768.PNG)
 
