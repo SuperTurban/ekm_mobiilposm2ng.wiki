@@ -7,7 +7,7 @@
 4. The mobile application should support Android 4.0 (API level 14) and newer version.
 5. The game leaderboard is updated in less than 10 seconds when there are new maximum scores in the database.
 6. The mobile application supports Estonian language.
-7. Game player should be able to visually distinguish between different game destination points on map and whether they are close to one or not.
+7. ~~Game player should be able to visually distinguish between different game destination points on map and whether they are close to one or not.~~ The client changed her mind and the point does not have to be distinguishable.
 
 # Testing the requirements
 ## Web application
@@ -21,7 +21,9 @@
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/res1280x768.PNG)
 
 ## Mobile app
-4.1 Android Studio doesn't let users create Android 4.0 device but 4.4.2 was tested
+4. Android Studio doesn't let users create Android 4.0 device but 4.4.2 was tested. Tested on Android 7.0 and 8.0 as well
+5. Problems with updating leaderboard
+6. App is in Estonian
+![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/eestikeelne.png)
 
-4.2 Tested on Android 7.0 and 8.0 as well
 
