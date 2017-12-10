@@ -20,3 +20,7 @@
 3.1 Tested with resolution 1280x768 and works well
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/res1280x768.PNG)
 
+## Mobile app
+4.1 Tested on Android 4.0
+4.2 Tested on Android 4.4.2
+
