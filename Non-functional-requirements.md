@@ -21,6 +21,7 @@
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/res1280x768.PNG)
 
 ## Mobile app
-4.1 Tested on Android 4.0
-4.2 Tested on Android 4.4.2
+4.1 Android Studio doesn't let users create Android 4.0 device but 4.4.2 was tested
+
+4.2 Tested on Android 7.0 and 8.0 as well
 
