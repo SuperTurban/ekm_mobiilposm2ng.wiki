@@ -4,10 +4,10 @@
 
 * CI
 
-* Internal accceptance testing
+* Internal acceptance testing
 
 * [Release notes](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Release-notes#iteration-4)
 
-* Non-functional requirements verification
+* [Non-functional requirements verification](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Non-functional-requirements#testing-the-requirements)
 
 * [Response to the peer-review](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Peer-review-response)
