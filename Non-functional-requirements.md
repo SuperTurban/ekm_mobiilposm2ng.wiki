@@ -9,7 +9,7 @@
 6. The mobile application supports Estonian language.
 7. Game player should be able to visually distinguish between different game destination points on map and whether they are close to one or not.
 
-#Testing the requirements
+# Testing the requirements
 ## Web application
 2.1 Tested with Google Chrome 50.0.2661.75 and works well
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/Chrome50.PNG)
