@@ -42,7 +42,8 @@ https://github.com/kuldar-daniel/ekmApp_android
 [Finished bugs](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?q=milestone%3A%22Iteration+4%22+is%3Aclosed+label%3Abug)
 
 Bugs fixed:
-[Changing tab UI] (https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/70)
+
+[Changing tab UI](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/70)
 
 ### Iteration 3
 
