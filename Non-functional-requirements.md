@@ -19,6 +19,8 @@
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/chrome63.PNG)
 3.1 Tested with resolution 1280x768 and works well
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/res1280x768.PNG)
+3.2 Tested with resolution 2560x1440 and works well
+![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/res2560x1440.png)
 
 ## Mobile app
 4. Android Studio doesn't let users create Android 4.0 device but 4.4.2 was tested. Tested on Android 7.0 and 8.0 as well
