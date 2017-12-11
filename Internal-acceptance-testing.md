@@ -28,3 +28,29 @@ Deleting the game, by clicking to the red cross next to, removes it from the lis
 
 **[UC-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-2---add-a-new-destination-point)**:
 
+Changing to tab "Mängude sihtkohad", has a button to add new destination points "Uus punkt"  and a list of previously added points.
+???
+
+Clicking on "Uus punkt", directs to a new view, where a new destination point can be added. Name, description, information (prompted after arriving at the destination), coordinated (chosen by clicking on the map), media files and a question either with a certain answer, with three multiple choice answers, or with creative answer can be added.
+
+Clicking "Salvesta" gives an error that title, description and coordinates have to be given.
+???
+
+Adding the title, description and coordinates and clicking "Salvesta", adds a new point.
+???
+
+Clicking "Tühista" directs back to the main view of the tab.
+
+Opening the just added point again, by clicking on it on the list on the left, makes it possible to change it. Changing any values and pressing "Salvesta", makes the changes. Adding media file works and adding a question works.
+???
+
+
+
+
+
+
+
+
+
+
+
