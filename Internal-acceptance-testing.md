@@ -1,4 +1,4 @@
-Going to the **WEBPAGE** https://ekmweb.herokuapp.com/#/ and logging in. Logging in works for the created user.
+**Going to the WEBPAGE https://ekmweb.herokuapp.com/#/ and logging in. Logging in works for the created user. Clicking "Logi välja" (upper right corner of the webpage) logs out from the page.**
 
 **[UC-1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-1---add-a-new-game):**
 
@@ -45,6 +45,41 @@ Opening the just added point again, by clicking on it on the list on the left, m
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/adding_media.png)
 
 Deleting a point (clicking "X" nest to the name) removes the point from the list and from all the created games, that it was added to.
+
+**Opening the mobileapp for the first time, asks the user to register (insert username and email, and notices that the user accepts the terms and conditions). From "Seaded", "Eemalda konto" button is seen, which lets user to log out**
+
+**[UC-3](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-3---join-a-game)**:
+
+After logging in, the main view of the map is seen (after registering while the app is reopened, it shows the main view directly)
+???
+
+A drop down list in the upper right corner (an arrow pointing down) is wmpty, as no games are chosen
+
+Clicking on a menu button on the upper left corner opens a sidebar, where "Mängud" button can be clicked
+???
+
+"Mängud" button opens a list of games with its title, short description, and view on the map, that gives an overview of the destination points.
+???
+
+Games can be chosen, by clicking on "MÄNGI" button which directs to the main view and showing the destination points on the map.
+???
+
+Clicking on a destination point on the map shows the name of the point and a short description.
+???
+
+Choosing another game to join (from sidebar "Mängud" and choosing another game by pressing "MÄNGI") again directs to the main view of the map, showing the points of a last chosen game
+???
+
+The dropdown list on the upper right corner now has a list of chosen games, clicking on one, changes the active game and shows the points of that game.
+
+
+
+
+
+
+
+
+
 
 
 
