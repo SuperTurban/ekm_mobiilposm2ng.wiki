@@ -1,4 +1,4 @@
-Going to the webpage https://ekmweb.herokuapp.com/#/ and logging in. Logging in works for the created user.
+Going to the **WEBPAGE** https://ekmweb.herokuapp.com/#/ and logging in. Logging in works for the created user.
 
 **[UC-1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-1---add-a-new-game):**
 
