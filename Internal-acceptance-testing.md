@@ -1,0 +1,13 @@
+Going to the webpage https://ekmweb.herokuapp.com/#/ and logging in. Logging in works for the created user.
+[UC-1](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-1---add-a-new-game):
+After logging in, the user is in "Mängud" tab.
+![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/m%C3%A4ngud.png)
+Clicking on "Uus rada", opens a view to add a new game.
+Saving a new game (pressing "Salvesta") without any input gives an error -- the user has to insert at least a title.
+![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/lisa_uus_rada_tyhi.png)
+After inserting a title, the game can be created by pressing "Salvesta".
+Adding a description and saving again notices user that it has been changed ("Muudetud")
+![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/m%C3%A4ng_muudetud.png)
+Changing the title and clicking "Salvesta", changes it on that view but left list changes only, if the tab is changed and gone back to "Mängud" tab.
+Adding destination points ("lisa pinktid" textbox) and clicking "Salvesta", adds the destination points.
+![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/m%C3%A4ngud_dest_ponts.png)
