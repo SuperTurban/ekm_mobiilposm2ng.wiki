@@ -26,3 +26,5 @@ Adding destination points ("lisa pinktid" textbox) and clicking "Salvesta", adds
 Deleting the game, by clicking to the red cross next to, removes it from the list, when going to another tab, everything is deleted and it is the same state as before logging in.
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/deleted_exists.png)
 
+**[UC-2](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-2---add-a-new-destination-point)
+
