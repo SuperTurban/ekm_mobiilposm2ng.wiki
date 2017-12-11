@@ -51,27 +51,27 @@ Deleting a point (clicking "X" nest to the name) removes the point from the list
 **[UC-3](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-3---join-a-game)**:
 
 After logging in, the main view of the map is seen (after registering while the app is reopened, it shows the main view directly)
-![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/maiempty)
+<a href="url"><img src="https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/main.png" align="left" height="400" ></a>
 
-A drop down list in the upper right corner (an arrow pointing down) is wmpty, as no games are chosen
+A drop-down list in the upper right corner (an arrow pointing down) is empty, as no games are chosen
 
 Clicking on a menu button on the upper left corner opens a sidebar, where "Mängud" button can be clicked
-![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/sidebar.png)
+<a href="url"><img src="https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/sidebar.png" align="left" height="400" ></a>
 
 "Mängud" button opens a list of games with its title, short description, and view on the map, that gives an overview of the destination points.
-![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/games.png)
+<a href="url"><img src="https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/games.png" align="left" height="400" ></a>
 
 Games can be chosen, by clicking on "MÄNGI" button which directs to the main view and showing the destination points on the map.
-![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/chosengame.png)
+<a href="url"><img src="https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/chosengame.png" align="left" height="400" ></a>
 
 Clicking on a destination point on the map shows the name of the point and a short description.
-![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/checking_dest.png)
+<a href="url"><img src="https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/checking_dest.png" align="left" height="400" ></a>
 
 Choosing another game to join (from sidebar "Mängud" and choosing another game by pressing "MÄNGI") again directs to the main view of the map, showing the points of a last chosen game
-![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/secondgame.png)
+<a href="url"><img src="https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/secondgame.png" align="left" height="400" ></a>
 
 The dropdown list on the upper right corner now has a list of chosen games, clicking on one, changes the active game and shows the points of that game.
-![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/chosengames.png)
+<a href="url"><img src="https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/chosengames.png" align="left" height="400" ></a>
 
 **[UC-4](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-4---solving-a-task-in-a-point-of-destination)**:
 
