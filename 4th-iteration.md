@@ -1,6 +1,6 @@
 [Requirements](https://courses.cs.ut.ee/2017/tvp/fall/Main/Fourth-iteration)
 
-* Automated tests:
+* [Automated tests](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/3rd-iteration#automated-tests)
 
 * [CI](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/3rd-iteration#ci)
 
