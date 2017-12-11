@@ -72,20 +72,6 @@ Choosing another game to join (from sidebar "Mängud" and choosing another game 
 
 The dropdown list on the upper right corner now has a list of chosen games, clicking on one, changes the active game and shows the points of that game.
 
+**[UC-4](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-4---solving-a-task-in-a-point-of-destination)**:
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+User has previously chosen games and approaches a destination.
