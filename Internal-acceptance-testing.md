@@ -16,6 +16,7 @@ Adding a description and saving again notices user that it has been changed ("Mu
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/m%C3%A4ng_muudetud.png)
 
 Changing the title and clicking "Salvesta", changes it on that view but left list changes only, if the tab is changed and gone back to "Mängud" tab.
+![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/muudetud_m%C3%A4ngu_pealkiri.png)
 
 Adding destination points ("lisa pinktid" textbox) and clicking "Salvesta", adds the destination points.
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/m%C3%A4ngud_dest_ponts.png)
