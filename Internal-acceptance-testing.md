@@ -20,3 +20,7 @@ Changing the title and clicking "Salvesta", changes it on that view but left lis
 
 Adding destination points ("lisa pinktid" textbox) and clicking "Salvesta", adds the destination points.
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/m%C3%A4ngud_dest_ponts.png)
+
+Deleting the game, by clicking to the red cross next to, removes it from the list, when going to another tab, everything is deleted.
+![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/deleted_exists.png)
+
