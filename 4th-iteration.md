@@ -2,7 +2,7 @@
 
 * Automated tests:
 
-* CI
+* [CI](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/3rd-iteration#ci)
 
 * Internal acceptance testing
 
