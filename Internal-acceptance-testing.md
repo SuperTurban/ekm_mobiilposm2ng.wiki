@@ -5,7 +5,8 @@ Going to the webpage https://ekmweb.herokuapp.com/#/ and logging in. Logging in 
 After logging in, the user is in "Mängud" tab.
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/m%C3%A4ngud.png)
 
-Clicking on "Uus rada", opens a view to add a new game.
+Clicking on "Uus rada", opens a view to add a new game, where title, description, and destination points can be created. Also, there you can change whether the game is active or non-active (users see it in mobile app or not) and what colour the pins of destination points are on the map in mobile app.
+
 
 Saving a new game (pressing "Salvesta") without any input gives an error -- the user has to insert at least a title.
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/lisa_uus_rada_tyhi.png)
@@ -21,6 +22,6 @@ Changing the title and clicking "Salvesta", changes it on that view but left lis
 Adding destination points ("lisa pinktid" textbox) and clicking "Salvesta", adds the destination points.
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/m%C3%A4ngud_dest_ponts.png)
 
-Deleting the game, by clicking to the red cross next to, removes it from the list, when going to another tab, everything is deleted.
+Deleting the game, by clicking to the red cross next to, removes it from the list, when going to another tab, everything is deleted and it is the same state as before logging in.
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/deleted_exists.png)
 
