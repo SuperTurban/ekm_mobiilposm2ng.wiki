@@ -52,7 +52,7 @@ Deleting a point (clicking "X" nest to the name) removes the point from the list
 
 After logging in, the main view of the map is seen (after registering while the app is reopened, it shows the main view directly)
 
-<a href="url"><img src="https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/main.png" align="left" height="400" ></a>
+<a href="url"><img align="center" img src="https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/main.png" align="left" height="400" ></a>
 
 A drop-down list in the upper right corner (an arrow pointing down) is empty, as no games are chosen
 
