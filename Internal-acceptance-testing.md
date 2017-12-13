@@ -84,3 +84,5 @@ The dropdown list on the upper right corner now has a list of chosen games, clic
 
 User has previously chosen games and approaches a destination.
 When in 25 m radius, a prompt opens with a text and a question.
+<a href="url"><img align="center" img src="https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/arrived.png" align="left" height="400" ></a>
+
