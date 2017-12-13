@@ -30,9 +30,17 @@
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/eestikeelne.png)
 
 ### Load tests
-Päring punkti sisestamiseks.
-![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/master/mockups/saveDesPoint.PNG)
+Screenshotid on tehtud peale päringute jooksutamist tulemustabelist.
+Tehtud 3 päringu kohta. Nagu näha, ei ole oodata serveri töö kokku jooksmist max 100 äpi kasutaja puhul.
 
-Päring kasutajate mängude pärimiseks.
-![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/master/mockups/getUserGames.PNG)
+Päring mängu punktide pärimiseks.
+Threadide arv 100.
+<img width="845" alt="getgamepoints" src="https://user-images.githubusercontent.com/25949098/33950564-66a83666-e035-11e7-83b4-2a94c2b31ad2.PNG">
 
+Päring kasutajate mängude pärimiseks. 
+Threadide arv 100.
+<img width="844" alt="getusergames" src="https://user-images.githubusercontent.com/25949098/33950565-66cc13d8-e035-11e7-8021-b30ae5db4572.PNG">
+
+Päring punkti sisestamiseks. 
+Threadide arv 10 (kuna veebirakendusel ei ole palju kasutajaid eeldatavasti).
+<img width="957" alt="savedespoint" src="https://user-images.githubusercontent.com/25949098/33950571-6bedd374-e035-11e7-8ca3-9dd002b1a219.PNG">
