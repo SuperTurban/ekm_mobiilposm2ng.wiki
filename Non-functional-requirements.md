@@ -27,7 +27,7 @@
 5. Leaderboard is updated but has some bugs.
 6. App is in Estonian
 
-![] (https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/eestikeelne.png)
+![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/eestikeelne.png)
 
 ### Load tests
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/master/mockups/saveDesPoint.PNG)
