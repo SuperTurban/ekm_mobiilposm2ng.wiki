@@ -36,16 +36,23 @@ https://github.com/kuldar-daniel/ekmApp_android
 * Open app "ekmApp"
 
 ### Iteration 4
-[Added terms and conditions link to mobileapp](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/111)
-[Added leaderboard tab to mobileapp](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/84)
-[Arriving at a destination point displays short description](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/75)
-[Showing destination points as a list at mobileapp](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/74)
-[Create user registration UI at mobileapp](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/21)
-
-
-
 
 [Finished issues](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=milestone%3A%22Iteration+4%22+is%3Aclosed)
+
+Webapp:
+
+Mobile app:
+
+[Added terms and conditions link to mobileapp](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/111)
+
+[Added leaderboard tab to mobileapp](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/84)
+
+[Arriving at a destination point displays short description](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/75)
+
+[Showing destination points as a list at mobileapp](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/74)
+
+[Create user registration UI at mobileapp](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/21)
+
 
 [Finished bugs](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?q=milestone%3A%22Iteration+4%22+is%3Aclosed+label%3Abug)
 
