@@ -40,23 +40,29 @@ https://github.com/kuldar-daniel/ekmApp_android
 [Finished issues](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=milestone%3A%22Iteration+4%22+is%3Aclosed)
 
 Webapp:
-[Accessing leaderboards in webapp](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/78)
+[Three types of questions can be added to a destination point: one aswer in text field, multiple choice or just text filed (without validation)](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/109)
 
-[Accessing users and emails in webapp](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/77)
+[Media files can be added to destination points](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/105)
+
+[Admin can choose the color of pins on the mobileapp for every game separately](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/112)
+
+[Accessing leaderboards](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/78)
+
+[Accessing users and emails](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/77)
 
 [Showing leaderboards for every game separately and overall](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/80)
 
 Mobile app:
 
-[Added terms and conditions link to mobileapp](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/111)
+[Added terms and conditions link](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/111)
 
-[Added leaderboard tab to mobileapp](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/84)
+[Added leaderboard tab](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/84)
 
 [Arriving at a destination point displays short description](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/75)
 
-[Showing destination points as a list at mobileapp](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/74)
+[Showing destination points as a list](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/74)
 
-[Create user registration UI at mobileapp](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/21)
+[Create user registration UI](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/21)
 
 Bugs fixed:
 
