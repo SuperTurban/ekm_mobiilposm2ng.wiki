@@ -30,5 +30,9 @@
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/eestikeelne.png)
 
 ### Load tests
+Päring punkti sisestamiseks.
 ![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/master/mockups/saveDesPoint.PNG)
+
+Päring kasutajate mängude pärimiseks.
+![](https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/master/mockups/getUserGames.PNG)
 
