@@ -32,6 +32,7 @@
 ### Load tests
 Screenshotid on tehtud peale päringute jooksutamist tulemustabelist.
 Tehtud 3 päringu kohta. Nagu näha, ei ole oodata serveri töö kokku jooksmist 100 äpi kasutaja puhul.
+Perioodiks, millal kõik kasutajat tegevust alustavad, valisime 10 sekundit.
 
 Päring mängu punktide pärimiseks.
 Threadide arv 100.
