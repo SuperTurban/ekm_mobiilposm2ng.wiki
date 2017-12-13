@@ -83,3 +83,4 @@ The dropdown list on the upper right corner now has a list of chosen games, clic
 **[UC-4](https://github.com/SuperTurban/ekm_mobiilposm2ng/wiki/Use-cases#uc-4---solving-a-task-in-a-point-of-destination)**:
 
 User has previously chosen games and approaches a destination.
+When in 25 m radius, a prompt opens with a text and a question.
