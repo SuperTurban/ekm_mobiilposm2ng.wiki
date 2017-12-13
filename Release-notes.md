@@ -40,6 +40,7 @@ https://github.com/kuldar-daniel/ekmApp_android
 [Finished issues](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=milestone%3A%22Iteration+4%22+is%3Aclosed)
 
 Webapp:
+
 [Three types of questions can be added to a destination point: one aswer in text field, multiple choice or just text filed (without validation)](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/109)
 
 [Media files can be added to destination points](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/105)
