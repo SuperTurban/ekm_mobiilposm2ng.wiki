@@ -29,5 +29,4 @@
 
 <a href="url"><img src="https://github.com/SuperTurban/ekm_mobiilposm2ng/blob/protokollid/eestikeelne.png" align="left" height="400" ></a>   
 
-# Performance testing
 
