@@ -37,6 +37,18 @@ https://github.com/kuldar-daniel/ekmApp_android
 
 ### Iteration 4
 
+In preparation:
+
+[Terms&conditions from client](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/29)
+
+[Showing leaderboards with different tabs @ mobapp](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/87)
+
+[Shows questions and other tasks when arriving but cant answer yet](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/104)
+
+[User can leave one game (delete its data)](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/120)
+
+[Adding tutorial to use the app](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/121)
+
 [Finished issues](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=milestone%3A%22Iteration+4%22+is%3Aclosed)
 
 Webapp:
@@ -59,7 +71,7 @@ Mobile app:
 
 [Added leaderboard tab](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/84)
 
-[Arriving at a destination point displays short description](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/75)
+[Arriving at a destination point displays short description](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/102)
 
 [Showing destination points as a list](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/74)
 
