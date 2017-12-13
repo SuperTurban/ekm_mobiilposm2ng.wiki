@@ -40,6 +40,11 @@ https://github.com/kuldar-daniel/ekmApp_android
 [Finished issues](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=milestone%3A%22Iteration+4%22+is%3Aclosed)
 
 Webapp:
+[Accessing leaderboards in webapp](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/78)
+
+[Accessing users and emails in webapp](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/77)
+
+[Showing leaderboards for every game separately and overall](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/80)
 
 Mobile app:
 
@@ -53,6 +58,7 @@ Mobile app:
 
 [Create user registration UI at mobileapp](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/21)
 
+Bugs fixed:
 
 [Finished bugs](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?q=milestone%3A%22Iteration+4%22+is%3Aclosed+label%3Abug)
 
