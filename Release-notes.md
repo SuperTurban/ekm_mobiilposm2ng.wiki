@@ -82,17 +82,18 @@ Webapp:
 
 [Validation for destination creation](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61) 
 
+* Creating games
+   * Validation for adding a title
+   * Description of the game
+   * Define as active/non-active (either shows in mobapp or not)
+   * Add destination points
+
 Bugs fixed:
  
 [Log out bug](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/67) 
 
 [Destination point editing bug](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues/61)
 
-* Creating games
-   * Validation for adding a title
-   * Description of the game
-   * Define as active/non-active (either shows in mobapp or not)
-   * Add destination points
 
 Known [bugs](https://github.com/SuperTurban/ekm_mobiilposm2ng/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3Abug+milestone%3A%22Iteration+4%22+)
 
