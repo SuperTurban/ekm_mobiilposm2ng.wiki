@@ -31,7 +31,7 @@
 
 ### Load tests
 Screenshotid on tehtud peale päringute jooksutamist tulemustabelist.
-Tehtud 3 päringu kohta. Nagu näha, ei ole oodata serveri töö kokku jooksmist max 100 äpi kasutaja puhul.
+Tehtud 3 päringu kohta. Nagu näha, ei ole oodata serveri töö kokku jooksmist 100 äpi kasutaja puhul.
 
 Päring mängu punktide pärimiseks.
 Threadide arv 100.
