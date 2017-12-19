@@ -13,7 +13,7 @@ The mobile application was developed using Android Studio and is soon uploaded t
 * The players first must register using a unique username and email and accept the terms and conditions after which they are directed to the main view.
 * In the main view, swiping to the right, opens sidebar, where
   * Games can be chosen. The game list shows the name, short description and all the locations on a small map. The information comes from the web application that employees have inserted.
-  * Leaderboards to compare with others.
+  * Leaderboards are shown to compare with others. SHows the usernames and scores.
   * Short tutorial.
   * Setting to remove the account and check the version.
 * After choosing a game (or games), the user can see the locations pinned on the main view map. On upper right corner can also check the list of the locations and clicking on a pin shows a short description of the location. 
@@ -21,6 +21,20 @@ The mobile application was developed using Android Studio and is soon uploaded t
 * User sees the info of the completed locations.
 
 ### What went well
+* Initial planning went well and the overview of the project was satisfactory. 
+* Everyone learned a lot, either from developing side, testing side or something else, but mostly how to run a project from start to finish. Cooperation between team members turned out great.
+* Task management and keeping things in Github worked out fine as all members could access recent changes and make their own additions.
+* Weekly meetings with mentor forced us to think at least weekly what we have done and discussed things through. Kept us on track.
+* A well-working web application and mobile app were developed that is ready to use as it is, but some additional changes are made according to the customer's wishes.
 
 ### What could be improved
+* Communication with the customer. As customer did not visit Tartu that often and gave us quite a lot of freedom on developing side, we didn't have that may meetups (6 up to date). Although we had a good overview from the beginning, more contact with the customer would have helped us developing exactly what the customer needed.
+* Better time management. Although we tracked issues well, still most of the work was done when the dates were approaching.
+* Distributing the workload more evenly among team members. People, who already knew, how to develop something, made their parts and less-experienced teammates did more support part.
+* Better planning from the beginning. Some things were not thought through that well (e.g. communication between server and application, what tags to give along etc) that would have made the developing smoother and then one side wouldn't have to wait for the other to finish before continuing. Although, this comes only with experience.
+
 ### Future
+* The web application will have minor changes (how to sort games or locations, show the locations on one map) and will be moved to customers server.
+* The mobile app will have some minor changes and uploaded to Google Play Store after customers approval.
+* The tutorail for the mobile app will be made.
+* Short description about the mobile app will be added to the Play Store.
