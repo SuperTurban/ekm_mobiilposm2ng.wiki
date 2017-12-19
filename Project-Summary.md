@@ -12,10 +12,10 @@ The web application was written using Node.js. It can be accessed only by ELM em
 The mobile application was developed using Android Studio and is soon uploaded to Google Play Store, where everyone can download it.
 * The players first must register using a unique username and email and accept the terms and conditions after which they are directed to the main view.
 * In the main view, swiping to the right, opens sidebar, where
-* * Games can be chosen. The game list shows the name, short description and all the locations on a small map. The information comes from the web application that employees have inserted.
-* * Leaderboards to compare with others.
-* * Short tutorial.
-* * Setting to remove the account and check the version.
+  * Games can be chosen. The game list shows the name, short description and all the locations on a small map. The information comes from the web application that employees have inserted.
+  * Leaderboards to compare with others.
+  * Short tutorial.
+  * Setting to remove the account and check the version.
 * After choosing a game (or games), the user can see the locations pinned on the main view map. On upper right corner can also check the list of the locations and clicking on a pin shows a short description of the location. 
 * After arriving at a location (25 m radius), one point is granted and info sent to the server and a prompt is opened in the mobile app, where the user can see the information about the location, media files and a question. After answering correctly, one additional point is granted. This info is sent to the server and the leaderboards are updated.
 * User sees the info of the completed locations.
