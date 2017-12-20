@@ -36,5 +36,5 @@ The mobile application was developed using Android Studio and is soon uploaded t
 ### Future
 * The web application will have minor changes (how to sort games or locations, show the locations on one map) and will be moved to customers server.
 * The mobile app will have some minor changes and uploaded to Google Play Store after customers approval.
-* The tutorail for the mobile app will be made.
+* The tutorial for the mobile app will be made.
 * Short description about the mobile app will be added to the Play Store.
